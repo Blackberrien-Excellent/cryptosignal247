@@ -15758,16 +15758,20 @@ function sortTable(tableId, colIdx, type) {
     var cellA = a.cells[colIdx];
     var cellB = b.cells[colIdx];
     if (type === "sig") {
-      var bA = parseFloat(cellA ? cellA.getAttribute("data-bars") : 999) || 999;
-      var bB = parseFloat(cellB ? cellB.getAttribute("data-bars") : 999) || 999;
-      return asc ? bA - bB : bB - bA;
+      var rawA = cellA ? cellA.getAttribute("data-bars") : null;
+      var rawB = cellB ? cellB.getAttribute("data-bars") : null;
+      var bA = (rawA !== null && !isNaN(parseFloat(rawA))) ? parseFloat(rawA) : 999999;
+      var bB = (rawB !== null && !isNaN(parseFloat(rawB))) ? parseFloat(rawB) : 999999;
+      return asc ? (bA - bB) : (bB - bA);
     }
     var ca = cellA ? cellA.innerText.trim() : "";
     var cb = cellB ? cellB.innerText.trim() : "";
     if (type === "num") {
-      var na = parseFloat(ca.replace(/[^0-9.-]+/g, "")) || 0;
-      var nb = parseFloat(cb.replace(/[^0-9.-]+/g, "")) || 0;
-      return asc ? na - nb : nb - na;
+      var na = parseFloat(ca.replace(/[^0-9.-]+/g, ""));
+      var nb = parseFloat(cb.replace(/[^0-9.-]+/g, ""));
+      na = isNaN(na) ? 0 : na;
+      nb = isNaN(nb) ? 0 : nb;
+      return asc ? (na - nb) : (nb - na);
     }
     return asc ? ca.localeCompare(cb) : cb.localeCompare(ca);
   });
