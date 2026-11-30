@@ -152,41 +152,60 @@
   .link-fb { background: rgba(24, 119, 242, 0.15); border-color: #1877f2; color: #42a5f5; }
   .link-fb:hover { background: #1877f2; color: #fff; box-shadow: 0 0 10px rgba(24,119,242,0.5); }
 
-  .header-center {
+    .header-center {
     display: flex;
-    justify-content: center;
     align-items: center;
-    flex: 1;
-    min-width: 240px;
+    justify-content: center;
+    padding: 6px 16px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    flex: 0 0 auto;
+    transition: all 0.3s ease;
+  }
+  .header-center:hover {
+    border: none;
+    box-shadow: none;
+    background: transparent;
   }
   .islamic-calligraphy-img {
-    height: 60px;
-    max-width: 320px;
+    height: 68px;
+    width: auto;
+    max-width: 260px;
     object-fit: contain;
-    filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.4));
-    transition: transform 0.3s;
+    filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.6));
+    transition: transform 0.3s ease, filter 0.3s ease;
   }
   .islamic-calligraphy-img:hover {
-    transform: scale(1.03);
+    transform: scale(1.04);
+    filter: drop-shadow(0 0 14px rgba(0, 229, 255, 0.9));
   }
 
-  .header-disclaimer {
-    max-width: 340px;
-    background: var(--warning-bg);
-    border: 1px solid var(--warning-border);
+    .header-disclaimer {
+    flex: 0 1 420px;
+    max-width: 450px;
+    background: rgba(255, 179, 0, 0.04);
+    border: 1px solid rgba(255, 179, 0, 0.3);
     border-radius: 8px;
-    padding: 8px 12px;
+    padding: 10px 14px;
+    color: #e2e8f0;
     font-size: 11px;
-    color: #e0e0e0;
-    line-height: 1.4;
+    line-height: 1.45;
   }
   .disclaimer-badge {
-    font-weight: 700;
-    color: var(--warning);
-    margin-bottom: 4px;
+    color: #ffb300;
+    font-weight: 800;
+    font-size: 10.5px;
+    letter-spacing: 0.8px;
     text-transform: uppercase;
-    letter-spacing: 0.5px;
-    font-size: 10px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .header-disclaimer p {
+    margin: 0;
+    color: #cbd5e1;
   }
   .collapsible-content.collapsed {
     display: none;
@@ -472,6 +491,27 @@
   .num-cell { font-family: 'Consolas', monospace; }
   .val-pos { color: var(--bull); font-weight: 700; }
   .val-neg { color: var(--bear); font-weight: 700; }
+  /* Responsive Media Queries (Mobile, Tablet, Chromebook, Laptop, PC) */
+  @media (max-width: 900px) {
+    .header { flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 14px; }
+    .header-left { flex-direction: column; align-items: center; text-align: center; }
+    .header-title-wrap { justify-content: center; }
+    .header-links { justify-content: center; }
+    .header-center { width: 100%; max-width: 320px; }
+    .header-disclaimer { max-width: 100%; width: 100%; flex: none; }
+    .guide-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 600px) {
+    body { font-size: 12px; }
+    .header { padding: 12px; }
+    .header-left { gap: 12px; min-width: auto; }
+    .logo-img { width: 56px; height: 56px; }
+    .header-title { font-size: 17px; }
+    .trading-guide-section, .stats, .controls, .wrap { padding: 10px 12px; }
+    .stat { padding: 5px 10px; font-size: 11px; }
+    .controls { flex-direction: column; align-items: stretch; gap: 8px; }
+    .controls input, .controls select, .controls .btn { width: 100%; }
+  }
 </style>
 </head>
 <body>
