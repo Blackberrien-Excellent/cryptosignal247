@@ -579,7 +579,7 @@
         <a href="https://www.tradingview.com/u/Blueberrien-Excellent" target="_blank" class="header-link link-tv"><svg class="btn-icon icon-tv" viewBox="0 0 36 28" width="18" height="14" fill="currentColor"><path d="M14 22H7V6h7v16zm1-16h7v16h-7V6zm8 16h7v-9h-7v9z"/></svg> TradingView</a>
         <a href="https://www.facebook.com/share/1En4Kxkwn3/" target="_blank" class="header-link link-fb"><svg class="btn-icon icon-fb" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> Facebook</a>
       </div>
-      <div class="header-sub">Scan: <b style="color:var(--cyan);">2026-12-05 11:38:02 PM PKT</b></div>
+      <div class="header-sub">Scan: <b style="color:var(--cyan);">2026-12-06 11:23:14 AM PKT</b></div>
     </div>
   </div>
   <div class="header-center">
@@ -633,10 +633,10 @@
 <!-- Stats Strip -->
 <div class="stats-strip">
   <div class="stat-box">Total Scanned: <span class="val" style="color:var(--cyan);">520</span></div>
-  <div class="stat-box">Buy Signals: <span class="val" style="color:var(--bull);">16</span></div>
-  <div class="stat-box">Sell Signals: <span class="val" style="color:#ff5252;">4</span></div>
+  <div class="stat-box">Buy Signals: <span class="val" style="color:var(--bull);">22</span></div>
+  <div class="stat-box">Sell Signals: <span class="val" style="color:#ff5252;">30</span></div>
   <div class="stat-box">Market: <span class="val" style="color:var(--rev);">Binance Futures</span></div>
-  <div class="stat-box">Failed: <span class="val" style="color:#ff5252;">500</span></div>
+  <div class="stat-box">Failed: <span class="val" style="color:#ff5252;">468</span></div>
 </div>
 
 <div class="controls">
@@ -648,7 +648,7 @@
 <!-- Table Section -->
 <div class="panel">
   <div class="panel-title" style="color:var(--cyan);">
-    <span>15M EMA 50 SIGNALS (20)</span>
+    <span>15M EMA 50 SIGNALS (52)</span>
   </div>
   <div style="overflow-x:auto">
     <table id="rsiema-table">
@@ -665,29 +665,435 @@
       </thead>
       <tbody>
         
-        <tr onclick="toggleRow('detail_CT')" class="main-row"
-            data-sym="CT">
-            <td class="sym-cell">CT</td>
-            <td style="font-weight:bold;">0.13715</td>
-            <td class="cnt"><span class="rsi-mid">56.0</span></td>
-            <td class="cnt"><span class="rsi-mid">57.8</span></td>
-            <td class="cnt"><span class="ema-bull">+2.21%</span></td>
-            <td class="cnt" data-bars="0"><span class="sig-badge sig-buy">▲ BUY (0b &bull; 05/12 11:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.13683 - H:0.14150</span></td>
+        <tr onclick="toggleRow('detail_1000PEPE')" class="main-row"
+            data-sym="1000PEPE">
+            <td class="sym-cell">1000PEPE</td>
+            <td style="font-weight:bold;">0.00310130</td>
+            <td class="cnt"><span class="rsi-mid">63.8</span></td>
+            <td class="cnt"><span class="rsi-high">66.3</span></td>
+            <td class="cnt"><span class="ema-bull">+2.78%</span></td>
+            <td class="cnt" data-bars="0"><span class="sig-badge sig-buy">▲ BUY (0b &bull; 06/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00306810 - H:0.00310160</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_CT">
+        <tr class="detail-row" id="tr_detail_1000PEPE">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_CT">
+                <div class="zone-detail-single" id="detail_1000PEPE">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 56.0</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 57.8</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.13418 (+2.21%)</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.8</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 66.3</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00302000 (+2.78%)</span> &nbsp;&nbsp;
                         <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (0 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
                             &#9654; Signal: <b>BUY</b> triggered <b>0 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.13683</b> &nbsp;|&nbsp; High: <b>0.14150</b>.
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00306810</b> &nbsp;|&nbsp; High: <b>0.00310160</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_BROCCOLIF3B')" class="main-row"
+            data-sym="BROCCOLIF3B">
+            <td class="sym-cell">BROCCOLIF3B</td>
+            <td style="font-weight:bold;">0.00370900</td>
+            <td class="cnt"><span class="rsi-mid">63.4</span></td>
+            <td class="cnt"><span class="rsi-high">70.9</span></td>
+            <td class="cnt"><span class="ema-bull">+1.71%</span></td>
+            <td class="cnt" data-bars="0"><span class="sig-badge sig-buy">▲ BUY (0b &bull; 06/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00369300 - H:0.00370900</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_BROCCOLIF3B">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_BROCCOLIF3B">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.4</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 70.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00365000 (+1.71%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (0 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>0 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00369300</b> &nbsp;|&nbsp; High: <b>0.00370900</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_NAORIS')" class="main-row"
+            data-sym="NAORIS">
+            <td class="sym-cell">NAORIS</td>
+            <td style="font-weight:bold;">0.02744</td>
+            <td class="cnt"><span class="rsi-mid">63.3</span></td>
+            <td class="cnt"><span class="rsi-high">69.7</span></td>
+            <td class="cnt"><span class="ema-bull">+5.92%</span></td>
+            <td class="cnt" data-bars="0"><span class="sig-badge sig-buy">▲ BUY (0b &bull; 06/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.02739 - H:0.02824</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_NAORIS">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_NAORIS">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.3</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 69.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02591 (+5.92%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (0 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>0 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02739</b> &nbsp;|&nbsp; High: <b>0.02824</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_AZTEC')" class="main-row"
+            data-sym="AZTEC">
+            <td class="sym-cell">AZTEC</td>
+            <td style="font-weight:bold;">0.00691000</td>
+            <td class="cnt"><span class="rsi-mid">62.9</span></td>
+            <td class="cnt"><span class="rsi-high">67.3</span></td>
+            <td class="cnt"><span class="ema-bull">+2.12%</span></td>
+            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 06/12 10:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00689000 - H:0.00719000</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_AZTEC">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_AZTEC">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 62.9</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 67.3</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00677000 (+2.12%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00689000</b> &nbsp;|&nbsp; High: <b>0.00719000</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_ELSA')" class="main-row"
+            data-sym="ELSA">
+            <td class="sym-cell">ELSA</td>
+            <td style="font-weight:bold;">0.08576</td>
+            <td class="cnt"><span class="rsi-high">67.3</span></td>
+            <td class="cnt"><span class="rsi-high">72.3</span></td>
+            <td class="cnt"><span class="ema-bull">+3.62%</span></td>
+            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 06/12 10:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.08423 - H:0.08630</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_ELSA">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_ELSA">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 67.3</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 72.3</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.08276 (+3.62%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.08423</b> &nbsp;|&nbsp; High: <b>0.08630</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_JELLYJELLY')" class="main-row"
+            data-sym="JELLYJELLY">
+            <td class="sym-cell">JELLYJELLY</td>
+            <td style="font-weight:bold;">0.03698</td>
+            <td class="cnt"><span class="rsi-high">73.9</span></td>
+            <td class="cnt"><span class="rsi-high">77.1</span></td>
+            <td class="cnt"><span class="ema-bull">+12.37%</span></td>
+            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 06/12 10:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.03607 - H:0.03985</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_JELLYJELLY">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_JELLYJELLY">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 73.9</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 77.1</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.03291 (+12.37%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.03607</b> &nbsp;|&nbsp; High: <b>0.03985</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_AIOT')" class="main-row"
+            data-sym="AIOT">
+            <td class="sym-cell">AIOT</td>
+            <td style="font-weight:bold;">0.09070</td>
+            <td class="cnt"><span class="rsi-high">68.7</span></td>
+            <td class="cnt"><span class="rsi-high">67.4</span></td>
+            <td class="cnt"><span class="ema-bull">+6.44%</span></td>
+            <td class="cnt" data-bars="3"><span class="sig-badge sig-buy">▲ BUY (3b &bull; 06/12 08:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.08731 - H:0.09173</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_AIOT">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_AIOT">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 68.7</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 67.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.08521 (+6.44%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (3 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>3 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.08731</b> &nbsp;|&nbsp; High: <b>0.09173</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_PROM')" class="main-row"
+            data-sym="PROM">
+            <td class="sym-cell">PROM</td>
+            <td style="font-weight:bold;">4.3690</td>
+            <td class="cnt"><span class="rsi-high">74.9</span></td>
+            <td class="cnt"><span class="rsi-high">82.0</span></td>
+            <td class="cnt"><span class="ema-bull">+10.78%</span></td>
+            <td class="cnt" data-bars="5"><span class="sig-badge sig-buy">▲ BUY (5b &bull; 06/12 06:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:4.0000 - H:4.1000</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_PROM">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_PROM">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 74.9</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 82.0</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 3.9440 (+10.78%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (5 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>5 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>4.0000</b> &nbsp;|&nbsp; High: <b>4.1000</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_AVAAI')" class="main-row"
+            data-sym="AVAAI">
+            <td class="sym-cell">AVAAI</td>
+            <td style="font-weight:bold;">0.00888900</td>
+            <td class="cnt"><span class="rsi-high">88.4</span></td>
+            <td class="cnt"><span class="rsi-high">92.7</span></td>
+            <td class="cnt"><span class="ema-bull">+46.48%</span></td>
+            <td class="cnt" data-bars="6"><span class="sig-badge sig-buy">▲ BUY (6b &bull; 06/12 05:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00584400 - H:0.00613600</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_AVAAI">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_AVAAI">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 88.4</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 92.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00607000 (+46.48%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (6 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>6 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00584400</b> &nbsp;|&nbsp; High: <b>0.00613600</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_CC')" class="main-row"
+            data-sym="CC">
+            <td class="sym-cell">CC</td>
+            <td style="font-weight:bold;">0.06907</td>
+            <td class="cnt"><span class="rsi-mid">56.3</span></td>
+            <td class="cnt"><span class="rsi-mid">55.9</span></td>
+            <td class="cnt"><span class="ema-bull">+1.17%</span></td>
+            <td class="cnt" data-bars="6"><span class="sig-badge sig-buy">▲ BUY (6b &bull; 06/12 05:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.06904 - H:0.07021</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_CC">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_CC">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.3</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 55.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.06827 (+1.17%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (6 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>6 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.06904</b> &nbsp;|&nbsp; High: <b>0.07021</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_XVG')" class="main-row"
+            data-sym="XVG">
+            <td class="sym-cell">XVG</td>
+            <td style="font-weight:bold;">0.00135400</td>
+            <td class="cnt"><span class="rsi-mid">63.2</span></td>
+            <td class="cnt"><span class="rsi-mid">59.4</span></td>
+            <td class="cnt"><span class="ema-bull">+3.01%</span></td>
+            <td class="cnt" data-bars="6"><span class="sig-badge sig-buy">▲ BUY (6b &bull; 06/12 05:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00133300 - H:0.00138000</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_XVG">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_XVG">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.2</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 59.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00131000 (+3.01%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (6 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>6 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00133300</b> &nbsp;|&nbsp; High: <b>0.00138000</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_ARIA')" class="main-row"
+            data-sym="ARIA">
+            <td class="sym-cell">ARIA</td>
+            <td style="font-weight:bold;">0.22213</td>
+            <td class="cnt"><span class="rsi-mid">63.2</span></td>
+            <td class="cnt"><span class="rsi-high">65.2</span></td>
+            <td class="cnt"><span class="ema-bull">+4.31%</span></td>
+            <td class="cnt" data-bars="7"><span class="sig-badge sig-buy">▲ BUY (7b &bull; 06/12 04:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.21741 - H:0.22122</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_ARIA">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_ARIA">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.2</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 65.2</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.21295 (+4.31%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (7 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>7 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.21741</b> &nbsp;|&nbsp; High: <b>0.22122</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_ESP')" class="main-row"
+            data-sym="ESP">
+            <td class="sym-cell">ESP</td>
+            <td style="font-weight:bold;">0.08236</td>
+            <td class="cnt"><span class="rsi-mid">63.6</span></td>
+            <td class="cnt"><span class="rsi-mid">63.7</span></td>
+            <td class="cnt"><span class="ema-bull">+3.59%</span></td>
+            <td class="cnt" data-bars="8"><span class="sig-badge sig-buy">▲ BUY (8b &bull; 06/12 03:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.08009 - H:0.08153</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_ESP">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_ESP">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.6</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 63.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.07950 (+3.59%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (8 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>8 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.08009</b> &nbsp;|&nbsp; High: <b>0.08153</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_GENIUS')" class="main-row"
+            data-sym="GENIUS">
+            <td class="sym-cell">GENIUS</td>
+            <td style="font-weight:bold;">0.25660</td>
+            <td class="cnt"><span class="rsi-high">67.0</span></td>
+            <td class="cnt"><span class="rsi-high">66.1</span></td>
+            <td class="cnt"><span class="ema-bull">+3.96%</span></td>
+            <td class="cnt" data-bars="8"><span class="sig-badge sig-buy">▲ BUY (8b &bull; 06/12 03:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.24780 - H:0.25290</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_GENIUS">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_GENIUS">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 67.0</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 66.1</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.24683 (+3.96%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (8 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>8 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.24780</b> &nbsp;|&nbsp; High: <b>0.25290</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_ARX')" class="main-row"
+            data-sym="ARX">
+            <td class="sym-cell">ARX</td>
+            <td style="font-weight:bold;">0.17630</td>
+            <td class="cnt"><span class="rsi-high">67.6</span></td>
+            <td class="cnt"><span class="rsi-mid">61.7</span></td>
+            <td class="cnt"><span class="ema-bull">+9.78%</span></td>
+            <td class="cnt" data-bars="10"><span class="sig-badge sig-buy">▲ BUY (10b &bull; 06/12 01:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.16570 - H:0.17880</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_ARX">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_ARX">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 67.6</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 61.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.16059 (+9.78%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (10 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>10 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.16570</b> &nbsp;|&nbsp; High: <b>0.17880</b>.
                         </div>
                     </div>
                 </div>
@@ -697,84 +1103,26 @@
         <tr onclick="toggleRow('detail_POWER')" class="main-row"
             data-sym="POWER">
             <td class="sym-cell">POWER</td>
-            <td style="font-weight:bold;">0.05562</td>
-            <td class="cnt"><span class="rsi-mid">62.2</span></td>
-            <td class="cnt"><span class="rsi-high">65.7</span></td>
-            <td class="cnt"><span class="ema-bull">+7.36%</span></td>
-            <td class="cnt" data-bars="0"><span class="sig-badge sig-buy">▲ BUY (0b &bull; 05/12 11:00 PM PK)</span></td>
+            <td style="font-weight:bold;">0.07510</td>
+            <td class="cnt"><span class="rsi-high">79.1</span></td>
+            <td class="cnt"><span class="rsi-high">74.6</span></td>
+            <td class="cnt"><span class="ema-bull">+28.46%</span></td>
+            <td class="cnt" data-bars="12"><span class="sig-badge sig-buy">▲ BUY (12b &bull; 05/12 11:00 PM PK)</span></td>
             <td class="cnt"><span class="hl-badge">L:0.05514 - H:0.05957</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_POWER">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_POWER">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 62.2</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 65.7</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.05181 (+7.36%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (0 bars ago)</span>
+                        <span class="rsi-high">&#9679; 1H RSI: 79.1</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 74.6</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.05846 (+28.46%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (12 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>0 bars ago</b>.<br>
+                            &#9654; Signal: <b>BUY</b> triggered <b>12 bars ago</b>.<br>
                             &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.05514</b> &nbsp;|&nbsp; High: <b>0.05957</b>.
-                        </div>
-                    </div>
-                </div>
-            </td>
-        </tr>
-
-        <tr onclick="toggleRow('detail_TRUTH')" class="main-row"
-            data-sym="TRUTH">
-            <td class="sym-cell">TRUTH</td>
-            <td style="font-weight:bold;">0.01406</td>
-            <td class="cnt"><span class="rsi-mid">59.3</span></td>
-            <td class="cnt"><span class="rsi-mid">61.8</span></td>
-            <td class="cnt"><span class="ema-bull">+1.75%</span></td>
-            <td class="cnt" data-bars="0"><span class="sig-badge sig-buy">▲ BUY (0b &bull; 05/12 11:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.01406 - H:0.01431</span></td>
-        </tr>
-        <tr class="detail-row" id="tr_detail_TRUTH">
-            <td colspan="7">
-                <div class="zone-detail-single" id="detail_TRUTH">
-                    <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 59.3</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 61.8</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01381 (+1.75%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (0 bars ago)</span>
-                    </div>
-                    <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>0 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01406</b> &nbsp;|&nbsp; High: <b>0.01431</b>.
-                        </div>
-                    </div>
-                </div>
-            </td>
-        </tr>
-
-        <tr onclick="toggleRow('detail_COLLECT')" class="main-row"
-            data-sym="COLLECT">
-            <td class="sym-cell">COLLECT</td>
-            <td style="font-weight:bold;">0.02647</td>
-            <td class="cnt"><span class="rsi-mid">57.0</span></td>
-            <td class="cnt"><span class="rsi-mid">59.3</span></td>
-            <td class="cnt"><span class="ema-bull">+3.14%</span></td>
-            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 05/12 10:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.02632 - H:0.02725</span></td>
-        </tr>
-        <tr class="detail-row" id="tr_detail_COLLECT">
-            <td colspan="7">
-                <div class="zone-detail-single" id="detail_COLLECT">
-                    <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 57.0</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 59.3</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02566 (+3.14%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
-                    </div>
-                    <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02632</b> &nbsp;|&nbsp; High: <b>0.02725</b>.
                         </div>
                     </div>
                 </div>
@@ -784,142 +1132,26 @@
         <tr onclick="toggleRow('detail_FHE')" class="main-row"
             data-sym="FHE">
             <td class="sym-cell">FHE</td>
-            <td style="font-weight:bold;">0.01818</td>
-            <td class="cnt"><span class="rsi-mid">55.9</span></td>
-            <td class="cnt"><span class="rsi-mid">62.6</span></td>
-            <td class="cnt"><span class="ema-bull">+3.17%</span></td>
-            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 05/12 10:00 PM PK)</span></td>
+            <td style="font-weight:bold;">0.02027</td>
+            <td class="cnt"><span class="rsi-mid">63.0</span></td>
+            <td class="cnt"><span class="rsi-mid">64.5</span></td>
+            <td class="cnt"><span class="ema-bull">+11.89%</span></td>
+            <td class="cnt" data-bars="13"><span class="sig-badge sig-buy">▲ BUY (13b &bull; 05/12 10:00 PM PK)</span></td>
             <td class="cnt"><span class="hl-badge">L:0.01827 - H:0.01926</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_FHE">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_FHE">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 55.9</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 62.6</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01762 (+3.17%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.0</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 64.5</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01812 (+11.89%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (13 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
+                            &#9654; Signal: <b>BUY</b> triggered <b>13 bars ago</b>.<br>
                             &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01827</b> &nbsp;|&nbsp; High: <b>0.01926</b>.
-                        </div>
-                    </div>
-                </div>
-            </td>
-        </tr>
-
-        <tr onclick="toggleRow('detail_VVV')" class="main-row"
-            data-sym="VVV">
-            <td class="sym-cell">VVV</td>
-            <td style="font-weight:bold;">23.7770</td>
-            <td class="cnt"><span class="rsi-mid">58.7</span></td>
-            <td class="cnt"><span class="rsi-mid">56.8</span></td>
-            <td class="cnt"><span class="ema-bull">+5.2%</span></td>
-            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 05/12 10:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:23.0890 - H:24.6110</span></td>
-        </tr>
-        <tr class="detail-row" id="tr_detail_VVV">
-            <td colspan="7">
-                <div class="zone-detail-single" id="detail_VVV">
-                    <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 58.7</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 56.8</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 22.6015 (+5.2%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
-                    </div>
-                    <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>23.0890</b> &nbsp;|&nbsp; High: <b>24.6110</b>.
-                        </div>
-                    </div>
-                </div>
-            </td>
-        </tr>
-
-        <tr onclick="toggleRow('detail_ZK')" class="main-row"
-            data-sym="ZK">
-            <td class="sym-cell">ZK</td>
-            <td style="font-weight:bold;">0.00568300</td>
-            <td class="cnt"><span class="rsi-mid">62.0</span></td>
-            <td class="cnt"><span class="rsi-mid">60.6</span></td>
-            <td class="cnt"><span class="ema-bull">+4.85%</span></td>
-            <td class="cnt" data-bars="1"><span class="sig-badge sig-buy">▲ BUY (1b &bull; 05/12 10:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.00581300 - H:0.00636900</span></td>
-        </tr>
-        <tr class="detail-row" id="tr_detail_ZK">
-            <td colspan="7">
-                <div class="zone-detail-single" id="detail_ZK">
-                    <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 62.0</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 60.6</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00542000 (+4.85%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (1 bars ago)</span>
-                    </div>
-                    <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>1 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00581300</b> &nbsp;|&nbsp; High: <b>0.00636900</b>.
-                        </div>
-                    </div>
-                </div>
-            </td>
-        </tr>
-
-        <tr onclick="toggleRow('detail_MERL')" class="main-row"
-            data-sym="MERL">
-            <td class="sym-cell">MERL</td>
-            <td style="font-weight:bold;">0.02909</td>
-            <td class="cnt"><span class="rsi-high">69.1</span></td>
-            <td class="cnt"><span class="rsi-high">72.3</span></td>
-            <td class="cnt"><span class="ema-bull">+13.55%</span></td>
-            <td class="cnt" data-bars="2"><span class="sig-badge sig-buy">▲ BUY (2b &bull; 05/12 09:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.02592 - H:0.02862</span></td>
-        </tr>
-        <tr class="detail-row" id="tr_detail_MERL">
-            <td colspan="7">
-                <div class="zone-detail-single" id="detail_MERL">
-                    <div class="zone-hdr-combined">
-                        <span class="rsi-high">&#9679; 1H RSI: 69.1</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 72.3</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02562 (+13.55%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (2 bars ago)</span>
-                    </div>
-                    <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>2 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02592</b> &nbsp;|&nbsp; High: <b>0.02862</b>.
-                        </div>
-                    </div>
-                </div>
-            </td>
-        </tr>
-
-        <tr onclick="toggleRow('detail_ZETA')" class="main-row"
-            data-sym="ZETA">
-            <td class="sym-cell">ZETA</td>
-            <td style="font-weight:bold;">0.02767</td>
-            <td class="cnt"><span class="rsi-high">67.0</span></td>
-            <td class="cnt"><span class="rsi-high">71.0</span></td>
-            <td class="cnt"><span class="ema-bull">+9.83%</span></td>
-            <td class="cnt" data-bars="2"><span class="sig-badge sig-buy">▲ BUY (2b &bull; 05/12 09:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.02560 - H:0.02731</span></td>
-        </tr>
-        <tr class="detail-row" id="tr_detail_ZETA">
-            <td colspan="7">
-                <div class="zone-detail-single" id="detail_ZETA">
-                    <div class="zone-hdr-combined">
-                        <span class="rsi-high">&#9679; 1H RSI: 67.0</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 71.0</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02519 (+9.83%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (2 bars ago)</span>
-                    </div>
-                    <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>2 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02560</b> &nbsp;|&nbsp; High: <b>0.02731</b>.
                         </div>
                     </div>
                 </div>
@@ -929,26 +1161,55 @@
         <tr onclick="toggleRow('detail_IDOL')" class="main-row"
             data-sym="IDOL">
             <td class="sym-cell">IDOL</td>
-            <td style="font-weight:bold;">0.02333</td>
-            <td class="cnt"><span class="rsi-mid">57.3</span></td>
-            <td class="cnt"><span class="rsi-mid">56.4</span></td>
-            <td class="cnt"><span class="ema-bull">+7.21%</span></td>
-            <td class="cnt" data-bars="6"><span class="sig-badge sig-buy">▲ BUY (6b &bull; 05/12 05:00 PM PK)</span></td>
+            <td style="font-weight:bold;">0.02476</td>
+            <td class="cnt"><span class="rsi-mid">60.6</span></td>
+            <td class="cnt"><span class="rsi-mid">58.7</span></td>
+            <td class="cnt"><span class="ema-bull">+8.39%</span></td>
+            <td class="cnt" data-bars="18"><span class="sig-badge sig-buy">▲ BUY (18b &bull; 05/12 05:00 PM PK)</span></td>
             <td class="cnt"><span class="hl-badge">L:0.02229 - H:0.02415</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_IDOL">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_IDOL">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 57.3</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 56.4</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02176 (+7.21%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (6 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 60.6</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 58.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02284 (+8.39%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (18 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>6 bars ago</b>.<br>
+                            &#9654; Signal: <b>BUY</b> triggered <b>18 bars ago</b>.<br>
                             &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02229</b> &nbsp;|&nbsp; High: <b>0.02415</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_GWEI')" class="main-row"
+            data-sym="GWEI">
+            <td class="sym-cell">GWEI</td>
+            <td style="font-weight:bold;">0.00927000</td>
+            <td class="cnt"><span class="rsi-mid">58.6</span></td>
+            <td class="cnt"><span class="rsi-mid">62.9</span></td>
+            <td class="cnt"><span class="ema-bull">+2.5%</span></td>
+            <td class="cnt" data-bars="22"><span class="sig-badge sig-buy">▲ BUY (22b &bull; 05/12 01:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00927000 - H:0.00946000</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_GWEI">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_GWEI">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 58.6</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 62.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00904000 (+2.5%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (22 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bull-zone">
+                            &#9654; Signal: <b>BUY</b> triggered <b>22 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00927000</b> &nbsp;|&nbsp; High: <b>0.00946000</b>.
                         </div>
                     </div>
                 </div>
@@ -958,25 +1219,25 @@
         <tr onclick="toggleRow('detail_PIEVERSE')" class="main-row"
             data-sym="PIEVERSE">
             <td class="sym-cell">PIEVERSE</td>
-            <td style="font-weight:bold;">2.9473</td>
-            <td class="cnt"><span class="rsi-mid">63.8</span></td>
-            <td class="cnt"><span class="rsi-high">65.9</span></td>
-            <td class="cnt"><span class="ema-bull">+5.33%</span></td>
-            <td class="cnt" data-bars="14"><span class="sig-badge sig-buy">▲ BUY (14b &bull; 05/12 09:00 AM PK)</span></td>
+            <td style="font-weight:bold;">3.1107</td>
+            <td class="cnt"><span class="rsi-high">65.0</span></td>
+            <td class="cnt"><span class="rsi-mid">62.5</span></td>
+            <td class="cnt"><span class="ema-bull">+7.33%</span></td>
+            <td class="cnt" data-bars="26"><span class="sig-badge sig-buy">▲ BUY (26b &bull; 05/12 09:00 AM PK)</span></td>
             <td class="cnt"><span class="hl-badge">L:2.8317 - H:2.8993</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_PIEVERSE">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_PIEVERSE">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 63.8</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 65.9</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 2.7982 (+5.33%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (14 bars ago)</span>
+                        <span class="rsi-high">&#9679; 1H RSI: 65.0</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 62.5</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 2.8982 (+7.33%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (26 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>14 bars ago</b>.<br>
+                            &#9654; Signal: <b>BUY</b> triggered <b>26 bars ago</b>.<br>
                             &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>2.8317</b> &nbsp;|&nbsp; High: <b>2.8993</b>.
                         </div>
                     </div>
@@ -984,29 +1245,116 @@
             </td>
         </tr>
 
-        <tr onclick="toggleRow('detail_SOMI')" class="main-row"
-            data-sym="SOMI">
-            <td class="sym-cell">SOMI</td>
-            <td style="font-weight:bold;">0.11730</td>
-            <td class="cnt"><span class="rsi-mid">55.8</span></td>
-            <td class="cnt"><span class="rsi-mid">56.4</span></td>
-            <td class="cnt"><span class="ema-bull">+1.72%</span></td>
-            <td class="cnt" data-bars="16"><span class="sig-badge sig-sell">▼ SELL (16b &bull; 05/12 07:00 AM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.10930 - H:0.11430</span></td>
+        <tr onclick="toggleRow('detail_BLESS')" class="main-row"
+            data-sym="BLESS">
+            <td class="sym-cell">BLESS</td>
+            <td style="font-weight:bold;">0.01348</td>
+            <td class="cnt"><span class="rsi-mid">55.9</span></td>
+            <td class="cnt"><span class="rsi-mid">55.4</span></td>
+            <td class="cnt"><span class="ema-bull">+2.88%</span></td>
+            <td class="cnt" data-bars="31"><span class="sig-badge sig-sell">▼ SELL (31b &bull; 05/12 04:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00969900 - H:0.01202</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_SOMI">
+        <tr class="detail-row" id="tr_detail_BLESS">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_SOMI">
+                <div class="zone-detail-single" id="detail_BLESS">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 55.8</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 56.4</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.11532 (+1.72%)</span> &nbsp;&nbsp;
-                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (16 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.9</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 55.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01310 (+2.88%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (31 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bear-zone">
-                            &#9654; Signal: <b>SELL</b> triggered <b>16 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.10930</b> &nbsp;|&nbsp; High: <b>0.11430</b>.
+                            &#9654; Signal: <b>SELL</b> triggered <b>31 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00969900</b> &nbsp;|&nbsp; High: <b>0.01202</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_XAN')" class="main-row"
+            data-sym="XAN">
+            <td class="sym-cell">XAN</td>
+            <td style="font-weight:bold;">0.00758200</td>
+            <td class="cnt"><span class="rsi-mid">59.7</span></td>
+            <td class="cnt"><span class="rsi-high">68.4</span></td>
+            <td class="cnt"><span class="ema-bull">+1.03%</span></td>
+            <td class="cnt" data-bars="31"><span class="sig-badge sig-sell">▼ SELL (31b &bull; 05/12 04:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00646000 - H:0.00746100</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_XAN">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_XAN">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 59.7</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 68.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00750000 (+1.03%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (31 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>31 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00646000</b> &nbsp;|&nbsp; High: <b>0.00746100</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_B')" class="main-row"
+            data-sym="B">
+            <td class="sym-cell">B</td>
+            <td style="font-weight:bold;">0.08900</td>
+            <td class="cnt"><span class="rsi-high">70.5</span></td>
+            <td class="cnt"><span class="rsi-high">82.3</span></td>
+            <td class="cnt"><span class="ema-bull">+9.37%</span></td>
+            <td class="cnt" data-bars="32"><span class="sig-badge sig-sell">▼ SELL (32b &bull; 05/12 03:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.07670 - H:0.09150</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_B">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_B">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-high">&#9679; 1H RSI: 70.5</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 82.3</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.08137 (+9.37%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (32 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>32 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.07670</b> &nbsp;|&nbsp; High: <b>0.09150</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_TRIA')" class="main-row"
+            data-sym="TRIA">
+            <td class="sym-cell">TRIA</td>
+            <td style="font-weight:bold;">0.00199300</td>
+            <td class="cnt"><span class="rsi-mid">59.6</span></td>
+            <td class="cnt"><span class="rsi-high">75.9</span></td>
+            <td class="cnt"><span class="ema-bear">-0.08%</span></td>
+            <td class="cnt" data-bars="35"><span class="sig-badge sig-sell">▼ SELL (35b &bull; 05/12 12:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00229200 - H:0.00233700</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_TRIA">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_TRIA">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 59.6</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 75.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00199000 (-0.08%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (35 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>35 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00229200</b> &nbsp;|&nbsp; High: <b>0.00233700</b>.
                         </div>
                     </div>
                 </div>
@@ -1016,25 +1364,25 @@
         <tr onclick="toggleRow('detail_ACT')" class="main-row"
             data-sym="ACT">
             <td class="sym-cell">ACT</td>
-            <td style="font-weight:bold;">0.00919100</td>
-            <td class="cnt"><span class="rsi-mid">64.2</span></td>
-            <td class="cnt"><span class="rsi-mid">56.2</span></td>
-            <td class="cnt"><span class="ema-bull">+13.37%</span></td>
-            <td class="cnt" data-bars="36"><span class="sig-badge sig-buy">▲ BUY (36b &bull; 04/12 11:00 AM PK)</span></td>
+            <td style="font-weight:bold;">0.01002</td>
+            <td class="cnt"><span class="rsi-high">66.6</span></td>
+            <td class="cnt"><span class="rsi-mid">60.2</span></td>
+            <td class="cnt"><span class="ema-bull">+15.22%</span></td>
+            <td class="cnt" data-bars="48"><span class="sig-badge sig-buy">▲ BUY (48b &bull; 04/12 11:00 AM PK)</span></td>
             <td class="cnt"><span class="hl-badge">L:0.00691100 - H:0.00764600</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_ACT">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_ACT">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 64.2</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 56.2</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00811000 (+13.37%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (36 bars ago)</span>
+                        <span class="rsi-high">&#9679; 1H RSI: 66.6</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 60.2</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00869000 (+15.22%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (48 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>36 bars ago</b>.<br>
+                            &#9654; Signal: <b>BUY</b> triggered <b>48 bars ago</b>.<br>
                             &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00691100</b> &nbsp;|&nbsp; High: <b>0.00764600</b>.
                         </div>
                     </div>
@@ -1042,58 +1390,116 @@
             </td>
         </tr>
 
-        <tr onclick="toggleRow('detail_O')" class="main-row"
-            data-sym="O">
-            <td class="sym-cell">O</td>
-            <td style="font-weight:bold;">0.92420</td>
-            <td class="cnt"><span class="rsi-mid">64.2</span></td>
-            <td class="cnt"><span class="rsi-mid">57.2</span></td>
-            <td class="cnt"><span class="ema-bull">+24.73%</span></td>
-            <td class="cnt" data-bars="49"><span class="sig-badge sig-buy">▲ BUY (49b &bull; 03/12 10:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.57120 - H:0.61790</span></td>
+        <tr onclick="toggleRow('detail_SWARMS')" class="main-row"
+            data-sym="SWARMS">
+            <td class="sym-cell">SWARMS</td>
+            <td style="font-weight:bold;">0.00551500</td>
+            <td class="cnt"><span class="rsi-mid">57.6</span></td>
+            <td class="cnt"><span class="rsi-high">71.8</span></td>
+            <td class="cnt"><span class="ema-bear">-3.0%</span></td>
+            <td class="cnt" data-bars="52"><span class="sig-badge sig-sell">▼ SELL (52b &bull; 04/12 07:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00691300 - H:0.00724900</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_O">
+        <tr class="detail-row" id="tr_detail_SWARMS">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_O">
+                <div class="zone-detail-single" id="detail_SWARMS">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 64.2</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 57.2</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.74096 (+24.73%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (49 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 57.6</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 71.8</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00569000 (-3.0%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (52 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>49 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.57120</b> &nbsp;|&nbsp; High: <b>0.61790</b>.
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>52 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00691300</b> &nbsp;|&nbsp; High: <b>0.00724900</b>.
                         </div>
                     </div>
                 </div>
             </td>
         </tr>
 
-        <tr onclick="toggleRow('detail_CKB')" class="main-row"
-            data-sym="CKB">
-            <td class="sym-cell">CKB</td>
-            <td style="font-weight:bold;">0.00163730</td>
-            <td class="cnt"><span class="rsi-high">72.7</span></td>
-            <td class="cnt"><span class="rsi-high">70.5</span></td>
-            <td class="cnt"><span class="ema-bull">+54.79%</span></td>
-            <td class="cnt" data-bars="57"><span class="sig-badge sig-buy">▲ BUY (57b &bull; 03/12 02:00 PM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.00082680 - H:0.00087600</span></td>
+        <tr onclick="toggleRow('detail_MAGMA')" class="main-row"
+            data-sym="MAGMA">
+            <td class="sym-cell">MAGMA</td>
+            <td style="font-weight:bold;">0.21991</td>
+            <td class="cnt"><span class="rsi-mid">55.7</span></td>
+            <td class="cnt"><span class="rsi-mid">60.9</span></td>
+            <td class="cnt"><span class="ema-bear">-0.76%</span></td>
+            <td class="cnt" data-bars="61"><span class="sig-badge sig-sell">▼ SELL (61b &bull; 03/12 10:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.22899 - H:0.23841</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_CKB">
+        <tr class="detail-row" id="tr_detail_MAGMA">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_CKB">
+                <div class="zone-detail-single" id="detail_MAGMA">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-high">&#9679; 1H RSI: 72.7</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 70.5</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00106000 (+54.79%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (57 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.7</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 60.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.22160 (-0.76%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (61 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>57 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00082680</b> &nbsp;|&nbsp; High: <b>0.00087600</b>.
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>61 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.22899</b> &nbsp;|&nbsp; High: <b>0.23841</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_1000RATS')" class="main-row"
+            data-sym="1000RATS">
+            <td class="sym-cell">1000RATS</td>
+            <td style="font-weight:bold;">0.00816000</td>
+            <td class="cnt"><span class="rsi-mid">56.4</span></td>
+            <td class="cnt"><span class="rsi-high">68.0</span></td>
+            <td class="cnt"><span class="ema-bear">-3.97%</span></td>
+            <td class="cnt" data-bars="67"><span class="sig-badge sig-sell">▼ SELL (67b &bull; 03/12 04:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.01074 - H:0.01111</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_1000RATS">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_1000RATS">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.4</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 68.0</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00850000 (-3.97%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (67 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>67 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01074</b> &nbsp;|&nbsp; High: <b>0.01111</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_SQD')" class="main-row"
+            data-sym="SQD">
+            <td class="sym-cell">SQD</td>
+            <td style="font-weight:bold;">0.01155</td>
+            <td class="cnt"><span class="rsi-mid">61.3</span></td>
+            <td class="cnt"><span class="rsi-high">68.9</span></td>
+            <td class="cnt"><span class="ema-bull">+1.55%</span></td>
+            <td class="cnt" data-bars="68"><span class="sig-badge sig-sell">▼ SELL (68b &bull; 03/12 03:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.01252 - H:0.01274</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_SQD">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_SQD">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 61.3</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 68.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01137 (+1.55%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (68 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>68 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01252</b> &nbsp;|&nbsp; High: <b>0.01274</b>.
                         </div>
                     </div>
                 </div>
@@ -1103,25 +1509,25 @@
         <tr onclick="toggleRow('detail_STRK')" class="main-row"
             data-sym="STRK">
             <td class="sym-cell">STRK</td>
-            <td style="font-weight:bold;">0.04737</td>
-            <td class="cnt"><span class="rsi-high">71.4</span></td>
-            <td class="cnt"><span class="rsi-high">67.2</span></td>
-            <td class="cnt"><span class="ema-bull">+28.78%</span></td>
-            <td class="cnt" data-bars="57"><span class="sig-badge sig-buy">▲ BUY (57b &bull; 03/12 02:00 PM PK)</span></td>
+            <td style="font-weight:bold;">0.06067</td>
+            <td class="cnt"><span class="rsi-mid">63.5</span></td>
+            <td class="cnt"><span class="rsi-mid">56.5</span></td>
+            <td class="cnt"><span class="ema-bull">+34.85%</span></td>
+            <td class="cnt" data-bars="69"><span class="sig-badge sig-buy">▲ BUY (69b &bull; 03/12 02:00 PM PK)</span></td>
             <td class="cnt"><span class="hl-badge">L:0.02908 - H:0.03081</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_STRK">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_STRK">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-high">&#9679; 1H RSI: 71.4</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 67.2</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.03678 (+28.78%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (57 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 63.5</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 56.5</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.04499 (+34.85%)</span> &nbsp;&nbsp;
+                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (69 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>57 bars ago</b>.<br>
+                            &#9654; Signal: <b>BUY</b> triggered <b>69 bars ago</b>.<br>
                             &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02908</b> &nbsp;|&nbsp; High: <b>0.03081</b>.
                         </div>
                     </div>
@@ -1129,87 +1535,580 @@
             </td>
         </tr>
 
-        <tr onclick="toggleRow('detail_MAGIC')" class="main-row"
-            data-sym="MAGIC">
-            <td class="sym-cell">MAGIC</td>
-            <td style="font-weight:bold;">0.06297</td>
-            <td class="cnt"><span class="rsi-mid">55.5</span></td>
-            <td class="cnt"><span class="rsi-mid">57.8</span></td>
-            <td class="cnt"><span class="ema-bull">+1.5%</span></td>
-            <td class="cnt" data-bars="60"><span class="sig-badge sig-sell">▼ SELL (60b &bull; 03/12 11:00 AM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.06552 - H:0.06745</span></td>
+        <tr onclick="toggleRow('detail_BAS')" class="main-row"
+            data-sym="BAS">
+            <td class="sym-cell">BAS</td>
+            <td style="font-weight:bold;">0.01056</td>
+            <td class="cnt"><span class="rsi-mid">57.3</span></td>
+            <td class="cnt"><span class="rsi-mid">58.4</span></td>
+            <td class="cnt"><span class="ema-bear">-0.46%</span></td>
+            <td class="cnt" data-bars="70"><span class="sig-badge sig-sell">▼ SELL (70b &bull; 03/12 01:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.01208 - H:0.01234</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_MAGIC">
+        <tr class="detail-row" id="tr_detail_BAS">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_MAGIC">
+                <div class="zone-detail-single" id="detail_BAS">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 55.5</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 57.8</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.06204 (+1.5%)</span> &nbsp;&nbsp;
-                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (60 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 57.3</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 58.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01061 (-0.46%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (70 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bear-zone">
-                            &#9654; Signal: <b>SELL</b> triggered <b>60 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.06552</b> &nbsp;|&nbsp; High: <b>0.06745</b>.
+                            &#9654; Signal: <b>SELL</b> triggered <b>70 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01208</b> &nbsp;|&nbsp; High: <b>0.01234</b>.
                         </div>
                     </div>
                 </div>
             </td>
         </tr>
 
-        <tr onclick="toggleRow('detail_GRAM')" class="main-row"
-            data-sym="GRAM">
-            <td class="sym-cell">GRAM</td>
-            <td style="font-weight:bold;">0.77000</td>
-            <td class="cnt"><span class="rsi-mid">56.1</span></td>
-            <td class="cnt"><span class="rsi-high">65.5</span></td>
-            <td class="cnt"><span class="ema-bear">-1.49%</span></td>
-            <td class="cnt" data-bars="90"><span class="sig-badge sig-sell">▼ SELL (90b &bull; 02/12 05:00 AM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.96400 - H:0.97200</span></td>
+        <tr onclick="toggleRow('detail_SAHARA')" class="main-row"
+            data-sym="SAHARA">
+            <td class="sym-cell">SAHARA</td>
+            <td style="font-weight:bold;">0.00367800</td>
+            <td class="cnt"><span class="rsi-mid">56.5</span></td>
+            <td class="cnt"><span class="rsi-mid">62.7</span></td>
+            <td class="cnt"><span class="ema-bear">-1.9%</span></td>
+            <td class="cnt" data-bars="70"><span class="sig-badge sig-sell">▼ SELL (70b &bull; 03/12 01:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00451300 - H:0.00464200</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_GRAM">
+        <tr class="detail-row" id="tr_detail_SAHARA">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_GRAM">
+                <div class="zone-detail-single" id="detail_SAHARA">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.5</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 62.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00375000 (-1.9%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (70 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>70 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00451300</b> &nbsp;|&nbsp; High: <b>0.00464200</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_BRETT')" class="main-row"
+            data-sym="BRETT">
+            <td class="sym-cell">BRETT</td>
+            <td style="font-weight:bold;">0.00275800</td>
+            <td class="cnt"><span class="rsi-mid">62.5</span></td>
+            <td class="cnt"><span class="rsi-high">65.0</span></td>
+            <td class="cnt"><span class="ema-bull">+1.39%</span></td>
+            <td class="cnt" data-bars="72"><span class="sig-badge sig-sell">▼ SELL (72b &bull; 03/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00309600 - H:0.00320100</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_BRETT">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_BRETT">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 62.5</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 65.0</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00272000 (+1.39%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (72 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>72 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00309600</b> &nbsp;|&nbsp; High: <b>0.00320100</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_CATI')" class="main-row"
+            data-sym="CATI">
+            <td class="sym-cell">CATI</td>
+            <td style="font-weight:bold;">0.03044</td>
+            <td class="cnt"><span class="rsi-mid">56.9</span></td>
+            <td class="cnt"><span class="rsi-mid">64.1</span></td>
+            <td class="cnt"><span class="ema-bear">-0.83%</span></td>
+            <td class="cnt" data-bars="72"><span class="sig-badge sig-sell">▼ SELL (72b &bull; 03/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.03360 - H:0.03514</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_CATI">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_CATI">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.9</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 64.1</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.03069 (-0.83%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (72 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>72 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.03360</b> &nbsp;|&nbsp; High: <b>0.03514</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_ON')" class="main-row"
+            data-sym="ON">
+            <td class="sym-cell">ON</td>
+            <td style="font-weight:bold;">0.06750</td>
+            <td class="cnt"><span class="rsi-mid">57.0</span></td>
+            <td class="cnt"><span class="rsi-high">67.2</span></td>
+            <td class="cnt"><span class="ema-bear">-4.39%</span></td>
+            <td class="cnt" data-bars="72"><span class="sig-badge sig-sell">▼ SELL (72b &bull; 03/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.09780 - H:0.10130</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_ON">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_ON">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 57.0</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 67.2</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.07060 (-4.39%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (72 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>72 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.09780</b> &nbsp;|&nbsp; High: <b>0.10130</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_STAR')" class="main-row"
+            data-sym="STAR">
+            <td class="sym-cell">STAR</td>
+            <td style="font-weight:bold;">0.02085</td>
+            <td class="cnt"><span class="rsi-mid">56.5</span></td>
+            <td class="cnt"><span class="rsi-high">75.7</span></td>
+            <td class="cnt"><span class="ema-bear">-5.2%</span></td>
+            <td class="cnt" data-bars="72"><span class="sig-badge sig-sell">▼ SELL (72b &bull; 03/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.02953 - H:0.03082</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_STAR">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_STAR">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.5</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 75.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02199 (-5.2%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (72 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>72 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02953</b> &nbsp;|&nbsp; High: <b>0.03082</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_STBL')" class="main-row"
+            data-sym="STBL">
+            <td class="sym-cell">STBL</td>
+            <td style="font-weight:bold;">0.01449</td>
+            <td class="cnt"><span class="rsi-mid">55.6</span></td>
+            <td class="cnt"><span class="rsi-high">71.7</span></td>
+            <td class="cnt"><span class="ema-bear">-4.11%</span></td>
+            <td class="cnt" data-bars="72"><span class="sig-badge sig-sell">▼ SELL (72b &bull; 03/12 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.01860 - H:0.01913</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_STBL">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_STBL">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.6</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 71.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01511 (-4.11%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (72 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>72 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01860</b> &nbsp;|&nbsp; High: <b>0.01913</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_POWR')" class="main-row"
+            data-sym="POWR">
+            <td class="sym-cell">POWR</td>
+            <td style="font-weight:bold;">0.03421</td>
+            <td class="cnt"><span class="rsi-mid">55.4</span></td>
+            <td class="cnt"><span class="rsi-mid">55.0</span></td>
+            <td class="cnt"><span class="ema-bear">-0.62%</span></td>
+            <td class="cnt" data-bars="79"><span class="sig-badge sig-sell">▼ SELL (79b &bull; 03/12 04:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.03834 - H:0.03893</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_POWR">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_POWR">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.4</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 55.0</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.03442 (-0.62%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (79 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>79 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.03834</b> &nbsp;|&nbsp; High: <b>0.03893</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_AIN')" class="main-row"
+            data-sym="AIN">
+            <td class="sym-cell">AIN</td>
+            <td style="font-weight:bold;">0.07097</td>
+            <td class="cnt"><span class="rsi-mid">60.4</span></td>
+            <td class="cnt"><span class="rsi-high">69.7</span></td>
+            <td class="cnt"><span class="ema-bull">+0.83%</span></td>
+            <td class="cnt" data-bars="81"><span class="sig-badge sig-sell">▼ SELL (81b &bull; 03/12 02:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.09660 - H:0.09709</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_AIN">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_AIN">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 60.4</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 69.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.07039 (+0.83%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (81 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>81 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.09660</b> &nbsp;|&nbsp; High: <b>0.09709</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_HOT')" class="main-row"
+            data-sym="HOT">
+            <td class="sym-cell">HOT</td>
+            <td style="font-weight:bold;">0.00027340</td>
+            <td class="cnt"><span class="rsi-mid">55.3</span></td>
+            <td class="cnt"><span class="rsi-mid">59.1</span></td>
+            <td class="cnt"><span class="ema-bear">-0.88%</span></td>
+            <td class="cnt" data-bars="81"><span class="sig-badge sig-sell">▼ SELL (81b &bull; 03/12 02:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00032050 - H:0.00032420</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_HOT">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_HOT">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.3</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 59.1</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00028000 (-0.88%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (81 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>81 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00032050</b> &nbsp;|&nbsp; High: <b>0.00032420</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_MINA')" class="main-row"
+            data-sym="MINA">
+            <td class="sym-cell">MINA</td>
+            <td style="font-weight:bold;">0.03733</td>
+            <td class="cnt"><span class="rsi-mid">56.5</span></td>
+            <td class="cnt"><span class="rsi-mid">56.8</span></td>
+            <td class="cnt"><span class="ema-bull">+0.77%</span></td>
+            <td class="cnt" data-bars="84"><span class="sig-badge sig-sell">▼ SELL (84b &bull; 02/12 11:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.04054 - H:0.04095</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_MINA">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_MINA">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.5</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 56.8</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.03704 (+0.77%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (84 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>84 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.04054</b> &nbsp;|&nbsp; High: <b>0.04095</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_XPIN')" class="main-row"
+            data-sym="XPIN">
+            <td class="sym-cell">XPIN</td>
+            <td style="font-weight:bold;">0.00060450</td>
+            <td class="cnt"><span class="rsi-mid">56.1</span></td>
+            <td class="cnt"><span class="rsi-high">66.5</span></td>
+            <td class="cnt"><span class="ema-bear">-1.39%</span></td>
+            <td class="cnt" data-bars="87"><span class="sig-badge sig-sell">▼ SELL (87b &bull; 02/12 08:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00069200 - H:0.00071010</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_XPIN">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_XPIN">
                     <div class="zone-hdr-combined">
                         <span class="rsi-mid">&#9679; 1H RSI: 56.1</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 65.5</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.78163 (-1.49%)</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 66.5</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00061000 (-1.39%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (87 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>87 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00069200</b> &nbsp;|&nbsp; High: <b>0.00071010</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_IRYS')" class="main-row"
+            data-sym="IRYS">
+            <td class="sym-cell">IRYS</td>
+            <td style="font-weight:bold;">0.01095</td>
+            <td class="cnt"><span class="rsi-mid">55.2</span></td>
+            <td class="cnt"><span class="rsi-mid">63.6</span></td>
+            <td class="cnt"><span class="ema-bear">-2.41%</span></td>
+            <td class="cnt" data-bars="90"><span class="sig-badge sig-sell">▼ SELL (90b &bull; 02/12 05:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.01410 - H:0.01418</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_IRYS">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_IRYS">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.2</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 63.6</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.01122 (-2.41%)</span> &nbsp;&nbsp;
                         <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (90 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bear-zone">
                             &#9654; Signal: <b>SELL</b> triggered <b>90 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.96400</b> &nbsp;|&nbsp; High: <b>0.97200</b>.
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.01410</b> &nbsp;|&nbsp; High: <b>0.01418</b>.
                         </div>
                     </div>
                 </div>
             </td>
         </tr>
 
-        <tr onclick="toggleRow('detail_ALGO')" class="main-row"
-            data-sym="ALGO">
-            <td class="sym-cell">ALGO</td>
-            <td style="font-weight:bold;">0.12334</td>
-            <td class="cnt"><span class="rsi-high">67.2</span></td>
-            <td class="cnt"><span class="rsi-high">68.8</span></td>
-            <td class="cnt"><span class="ema-bull">+21.08%</span></td>
-            <td class="cnt" data-bars="115"><span class="sig-badge sig-buy">▲ BUY (115b &bull; 01/12 04:00 AM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.07869 - H:0.07966</span></td>
+        <tr onclick="toggleRow('detail_ICNT')" class="main-row"
+            data-sym="ICNT">
+            <td class="sym-cell">ICNT</td>
+            <td style="font-weight:bold;">0.20290</td>
+            <td class="cnt"><span class="rsi-mid">58.5</span></td>
+            <td class="cnt"><span class="rsi-mid">62.4</span></td>
+            <td class="cnt"><span class="ema-bear">-1.35%</span></td>
+            <td class="cnt" data-bars="91"><span class="sig-badge sig-sell">▼ SELL (91b &bull; 02/12 04:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.28590 - H:0.29230</span></td>
         </tr>
-        <tr class="detail-row" id="tr_detail_ALGO">
+        <tr class="detail-row" id="tr_detail_ICNT">
             <td colspan="7">
-                <div class="zone-detail-single" id="detail_ALGO">
+                <div class="zone-detail-single" id="detail_ICNT">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-high">&#9679; 1H RSI: 67.2</span> &nbsp;&nbsp;
-                        <span class="rsi-high">&#9679; 30M RSI: 68.8</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.10187 (+21.08%)</span> &nbsp;&nbsp;
-                        <span style="color:#00e676;font-weight:bold;">&#9679; Trigger: BUY (115 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 58.5</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 62.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.20567 (-1.35%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (91 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
-                        <div class="zone-item bull-zone">
-                            &#9654; Signal: <b>BUY</b> triggered <b>115 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.07869</b> &nbsp;|&nbsp; High: <b>0.07966</b>.
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>91 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.28590</b> &nbsp;|&nbsp; High: <b>0.29230</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_SKY')" class="main-row"
+            data-sym="SKY">
+            <td class="sym-cell">SKY</td>
+            <td style="font-weight:bold;">0.04386</td>
+            <td class="cnt"><span class="rsi-mid">56.4</span></td>
+            <td class="cnt"><span class="rsi-mid">57.7</span></td>
+            <td class="cnt"><span class="ema-bear">-0.11%</span></td>
+            <td class="cnt" data-bars="92"><span class="sig-badge sig-sell">▼ SELL (92b &bull; 02/12 03:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.05010 - H:0.05041</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_SKY">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_SKY">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.4</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 57.7</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.04391 (-0.11%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (92 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>92 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.05010</b> &nbsp;|&nbsp; High: <b>0.05041</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_AKE')" class="main-row"
+            data-sym="AKE">
+            <td class="sym-cell">AKE</td>
+            <td style="font-weight:bold;">0.00046000</td>
+            <td class="cnt"><span class="rsi-mid">56.1</span></td>
+            <td class="cnt"><span class="rsi-high">67.1</span></td>
+            <td class="cnt"><span class="ema-bear">-7.86%</span></td>
+            <td class="cnt" data-bars="97"><span class="sig-badge sig-sell">▼ SELL (97b &bull; 02/12 10:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00086000 - H:0.00088200</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_AKE">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_AKE">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.1</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 67.1</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00050000 (-7.86%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (97 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>97 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00086000</b> &nbsp;|&nbsp; High: <b>0.00088200</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_KAS')" class="main-row"
+            data-sym="KAS">
+            <td class="sym-cell">KAS</td>
+            <td style="font-weight:bold;">0.02265</td>
+            <td class="cnt"><span class="rsi-mid">59.1</span></td>
+            <td class="cnt"><span class="rsi-mid">59.9</span></td>
+            <td class="cnt"><span class="ema-bull">+0.83%</span></td>
+            <td class="cnt" data-bars="102"><span class="sig-badge sig-sell">▼ SELL (102b &bull; 02/12 05:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.02598 - H:0.02610</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_KAS">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_KAS">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 59.1</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 59.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02246 (+0.83%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (102 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>102 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.02598</b> &nbsp;|&nbsp; High: <b>0.02610</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_XNY')" class="main-row"
+            data-sym="XNY">
+            <td class="sym-cell">XNY</td>
+            <td style="font-weight:bold;">0.00349200</td>
+            <td class="cnt"><span class="rsi-mid">55.5</span></td>
+            <td class="cnt"><span class="rsi-mid">57.9</span></td>
+            <td class="cnt"><span class="ema-bear">-1.58%</span></td>
+            <td class="cnt" data-bars="103"><span class="sig-badge sig-sell">▼ SELL (103b &bull; 02/12 04:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.00452900 - H:0.00457200</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_XNY">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_XNY">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 55.5</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 57.9</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.00355000 (-1.58%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (103 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>103 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.00452900</b> &nbsp;|&nbsp; High: <b>0.00457200</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_SKYAI')" class="main-row"
+            data-sym="SKYAI">
+            <td class="sym-cell">SKYAI</td>
+            <td style="font-weight:bold;">0.02389</td>
+            <td class="cnt"><span class="rsi-mid">58.9</span></td>
+            <td class="cnt"><span class="rsi-high">68.4</span></td>
+            <td class="cnt"><span class="ema-bear">-1.3%</span></td>
+            <td class="cnt" data-bars="132"><span class="sig-badge sig-sell">▼ SELL (132b &bull; 30/11 11:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.03250 - H:0.03350</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_SKYAI">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_SKYAI">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 58.9</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 68.4</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.02420 (-1.3%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (132 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>132 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.03250</b> &nbsp;|&nbsp; High: <b>0.03350</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_M')" class="main-row"
+            data-sym="M">
+            <td class="sym-cell">M</td>
+            <td style="font-weight:bold;">0.51210</td>
+            <td class="cnt"><span class="rsi-mid">56.2</span></td>
+            <td class="cnt"><span class="rsi-mid">62.5</span></td>
+            <td class="cnt"><span class="ema-bear">-3.37%</span></td>
+            <td class="cnt" data-bars="140"><span class="sig-badge sig-sell">▼ SELL (140b &bull; 30/11 03:00 PM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.73250 - H:0.74190</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_M">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_M">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 56.2</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 62.5</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.52996 (-3.37%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (140 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>140 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.73250</b> &nbsp;|&nbsp; High: <b>0.74190</b>.
                         </div>
                     </div>
                 </div>
@@ -1219,26 +2118,55 @@
         <tr onclick="toggleRow('detail_ASTER')" class="main-row"
             data-sym="ASTER">
             <td class="sym-cell">ASTER</td>
-            <td style="font-weight:bold;">0.37850</td>
-            <td class="cnt"><span class="rsi-mid">55.3</span></td>
-            <td class="cnt"><span class="rsi-mid">56.9</span></td>
-            <td class="cnt"><span class="ema-bear">-1.39%</span></td>
-            <td class="cnt" data-bars="140"><span class="sig-badge sig-sell">▼ SELL (140b &bull; 30/11 03:00 AM PK)</span></td>
-            <td class="cnt"><span class="hl-badge">L:0.48960 - H:0.49370</span></td>
+            <td style="font-weight:bold;">0.38670</td>
+            <td class="cnt"><span class="rsi-mid">57.6</span></td>
+            <td class="cnt"><span class="rsi-mid">55.5</span></td>
+            <td class="cnt"><span class="ema-bull">+0.47%</span></td>
+            <td class="cnt" data-bars="144"><span class="sig-badge sig-sell">▼ SELL (144b &bull; 30/11 11:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.48850 - H:0.49160</span></td>
         </tr>
         <tr class="detail-row" id="tr_detail_ASTER">
             <td colspan="7">
                 <div class="zone-detail-single" id="detail_ASTER">
                     <div class="zone-hdr-combined">
-                        <span class="rsi-mid">&#9679; 1H RSI: 55.3</span> &nbsp;&nbsp;
-                        <span class="rsi-mid">&#9679; 30M RSI: 56.9</span> &nbsp;&nbsp;
-                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.38385 (-1.39%)</span> &nbsp;&nbsp;
-                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (140 bars ago)</span>
+                        <span class="rsi-mid">&#9679; 1H RSI: 57.6</span> &nbsp;&nbsp;
+                        <span class="rsi-mid">&#9679; 30M RSI: 55.5</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.38488 (+0.47%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (144 bars ago)</span>
                     </div>
                     <div class="zone-col-single">
                         <div class="zone-item bear-zone">
-                            &#9654; Signal: <b>SELL</b> triggered <b>140 bars ago</b>.<br>
-                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.48960</b> &nbsp;|&nbsp; High: <b>0.49370</b>.
+                            &#9654; Signal: <b>SELL</b> triggered <b>144 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.48850</b> &nbsp;|&nbsp; High: <b>0.49160</b>.
+                        </div>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr onclick="toggleRow('detail_TA')" class="main-row"
+            data-sym="TA">
+            <td class="sym-cell">TA</td>
+            <td style="font-weight:bold;">0.09388</td>
+            <td class="cnt"><span class="rsi-mid">61.8</span></td>
+            <td class="cnt"><span class="rsi-high">71.6</span></td>
+            <td class="cnt"><span class="ema-bull">+0.63%</span></td>
+            <td class="cnt" data-bars="148"><span class="sig-badge sig-sell">▼ SELL (148b &bull; 30/11 07:00 AM PK)</span></td>
+            <td class="cnt"><span class="hl-badge">L:0.11322 - H:0.11492</span></td>
+        </tr>
+        <tr class="detail-row" id="tr_detail_TA">
+            <td colspan="7">
+                <div class="zone-detail-single" id="detail_TA">
+                    <div class="zone-hdr-combined">
+                        <span class="rsi-mid">&#9679; 1H RSI: 61.8</span> &nbsp;&nbsp;
+                        <span class="rsi-high">&#9679; 30M RSI: 71.6</span> &nbsp;&nbsp;
+                        <span style="color:#00BFFF;font-weight:bold;">&#9679; Mid: 0.09329 (+0.63%)</span> &nbsp;&nbsp;
+                        <span style="color:#ff5252;font-weight:bold;">&#9679; Trigger: SELL (148 bars ago)</span>
+                    </div>
+                    <div class="zone-col-single">
+                        <div class="zone-item bear-zone">
+                            &#9654; Signal: <b>SELL</b> triggered <b>148 bars ago</b>.<br>
+                            &#9654; <b>Entry Zone (L-H Range):</b> Low: <b>0.11322</b> &nbsp;|&nbsp; High: <b>0.11492</b>.
                         </div>
                     </div>
                 </div>
