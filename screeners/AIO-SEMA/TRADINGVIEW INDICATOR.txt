@@ -1,0 +1,199 @@
+//@version=6
+indicator("AIO-DUAL CHANNELS & LINE ", shorttitle="AIO-DC&L", overlay=true, max_labels_count=20)
+
+// ═════════════════════════════════════════════════════════════
+// ░░ COPIED CONSTANTS / RSI FOR BAR COLOR & INFO PANEL ░░
+// ═════════════════════════════════════════════════════════════
+const color C_TRANSP  = color.new(#000000, 100)
+const color INFO_BLUE = color.new(#00BFFF, 0)
+
+float rsiHiTh        = 65.0
+float rsiLoTh        = 39.0
+bool  show_bar_color = true
+bool  show_rsi_table = true
+float rsi_series     = ta.rsi(close, 14)
+
+// ═════════════════════════════════════════════════════════════
+// ░░ MA CHANNEL SETTINGS ░░
+// ═════════════════════════════════════════════════════════════
+string maType = input.string("EMA", "MA Type", options=["SMA","EMA","WMA-Auto","None"], group="MA Channel")
+int    maLen  = input.int(240, "MA Length", minval=1, maxval=5000, group="MA Channel")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ VWAP CHANNEL SETTINGS ░░
+// ═════════════════════════════════════════════════════════════
+string vwapMode = input.string("VWAP", "VWAP Mode", options=["CVWAP","VWAP","None"], group="VWAP Channel")
+int    vwapLen  = input.int(48, "VWAP Length", minval=1, group="VWAP Channel")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ MA CALCULATION ░░
+// ═════════════════════════════════════════════════════════════
+float tfMin    = timeframe.in_seconds(timeframe.period) / 60.0
+int   lenAuto  = math.max(1, math.round(7.0 * (1440.0 / tfMin)))
+int   maEffLen = maType == "WMA-Auto" ? lenAuto : maLen
+
+float maHi  = maType == "EMA"      ? ta.ema(high, maLen)   :
+              maType == "WMA-Auto" ? ta.sma(high, lenAuto) :
+              maType == "None"     ? na                    :
+              ta.sma(high, maLen)
+float maLo  = maType == "EMA"      ? ta.ema(low,  maLen)   :
+              maType == "WMA-Auto" ? ta.sma(low,  lenAuto) :
+              maType == "None"     ? na                    :
+              ta.sma(low,  maLen)
+float maMid = (maHi + maLo) * 0.5
+
+// ═════════════════════════════════════════════════════════════
+// ░░ VWAP CALCULATION ░░
+// ═════════════════════════════════════════════════════════════
+float volSum   = math.sum(volume,         vwapLen)
+float vwapH    = math.sum(high  * volume, vwapLen) / volSum
+float vwapL    = math.sum(low   * volume, vwapLen) / volSum
+float vwapM    = (vwapH + vwapL) * 0.5
+float vwapLine = math.sum(hl2   * volume, vwapLen) / volSum
+
+// ═════════════════════════════════════════════════════════════
+// ░░ MA CHANNEL PLOT ░░
+// ═════════════════════════════════════════════════════════════
+pMaHi = plot(maHi, "MA Hi", color=color.new(#4dc9f6, 100), linewidth=1)
+pMaLo = plot(maLo, "MA Lo", color=color.new(#4dc9f6, 100), linewidth=1)
+fill(pMaHi, pMaLo, color=maType != "None" ? color.new(#4dc9f6, 75) : na, title="MA Fill")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ VWAP CHANNEL PLOT ░░
+// ═════════════════════════════════════════════════════════════
+plot(vwapMode == "VWAP" ? vwapLine : na, "VWAP Line", color=color.new(color.blue, 0), linewidth=2)
+pVwapH = plot(vwapMode == "CVWAP" ? vwapH : na, display=display.none, editable=false)
+pVwapL = plot(vwapMode == "CVWAP" ? vwapL : na, display=display.none, editable=false)
+fill(pVwapH, pVwapL, color=vwapMode == "CVWAP" ? color.new(color.blue, 80) : na, title="VWAP Fill")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ MA BUY / SELL LOGIC ░░
+// ═════════════════════════════════════════════════════════════
+bool maBuyCond  = maType != "None" and not na(maHi) and open > maHi and low  > maHi
+bool maSellCond = maType != "None" and not na(maLo) and open < maLo and high < maLo
+
+var int maRegime  = 0
+bool    maBuySig  = false
+bool    maSellSig = false
+
+if barstate.isconfirmed
+    if maBuyCond and maRegime != 1
+        maRegime  := 1
+        maBuySig  := true
+    if maSellCond and maRegime != -1
+        maRegime  := -1
+        maSellSig := true
+
+// ═════════════════════════════════════════════════════════════
+// ░░ VWAP BUY / SELL LOGIC ░░
+// ═════════════════════════════════════════════════════════════
+bool vwapBuyCond  = vwapMode == "CVWAP" and not na(vwapH)    and open > vwapH    and low  > vwapH    or
+                     vwapMode == "VWAP"  and not na(vwapLine) and open > vwapLine and low  > vwapLine
+bool vwapSellCond = vwapMode == "CVWAP" and not na(vwapL)    and open < vwapL    and high < vwapL    or
+                     vwapMode == "VWAP"  and not na(vwapLine) and open < vwapLine and high < vwapLine
+
+var int vwapRegime  = 0
+bool    vwapBuySig  = false
+bool    vwapSellSig = false
+
+if barstate.isconfirmed
+    if vwapBuyCond and vwapRegime != 1
+        vwapRegime  := 1
+        vwapBuySig  := true
+    if vwapSellCond and vwapRegime != -1
+        vwapRegime  := -1
+        vwapSellSig := true
+
+// ═════════════════════════════════════════════════════════════
+// ░░ MA SIGNALS ░░
+// ═════════════════════════════════════════════════════════════
+plotshape(maBuySig,  title="MA BUY",  style=shape.labelup,   location=location.belowbar, color=#00FF88, textcolor=color.black, size=size.tiny, text="MB")
+plotshape(maSellSig, title="MA SELL", style=shape.labeldown, location=location.abovebar, color=#FF1744, textcolor=color.white, size=size.tiny, text="MS")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ VWAP SIGNALS ░░
+// ═════════════════════════════════════════════════════════════
+plotshape(vwapBuySig,  title="VWAP BUY",  style=shape.labelup,   location=location.belowbar, color=#00E5FF, textcolor=color.black, size=size.tiny, text="VB")
+plotshape(vwapSellSig, title="VWAP SELL", style=shape.labeldown, location=location.abovebar, color=#FF6D00, textcolor=color.white, size=size.tiny, text="VS")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ MA INFO LABEL ░░
+// ═════════════════════════════════════════════════════════════
+var label maLbl = na
+if barstate.islast
+    label.delete(maLbl)
+    if maType != "None" and not na(maMid) and close > 0
+        float  gap    = (close / maMid - 1.0) * 100.0
+        string maName = maType == "WMA-Auto" ? "WMA" : maType
+        string txt    = maName + " " + str.tostring(maEffLen)    + " | " +
+                         str.tostring(maMid, format.mintick)       + " | " +
+                         (gap >= 0 ? "+" : "") + str.tostring(gap, "0.00") + "%"
+        maLbl := label.new(
+             x         = bar_index + 2,
+             y         = maHi,
+             text      = txt,
+             xloc      = xloc.bar_index,
+             style     = label.style_label_left,
+             color     = #4dc9f6,
+             textcolor = color.black,
+             size      = size.small)
+
+// ═════════════════════════════════════════════════════════════
+// ░░ VWAP INFO LABEL ░░
+// ═════════════════════════════════════════════════════════════
+var label vwapLbl = na
+if barstate.islast
+    label.delete(vwapLbl)
+    if vwapMode != "None" and close > 0
+        float  refVal = vwapMode == "VWAP" ? vwapLine : vwapM
+        float  refY   = vwapMode == "VWAP" ? vwapLine : vwapL
+        float  gap    = (close / refVal - 1.0) * 100.0
+        string txt    = vwapMode + " " + str.tostring(vwapLen)        + " | " +
+                         str.tostring(refVal, format.mintick)           + " | " +
+                         (gap >= 0 ? "+" : "") + str.tostring(gap, "0.00") + "%"
+        vwapLbl := label.new(
+             x         = bar_index + 2,
+             y         = refY,
+             text      = txt,
+             xloc      = xloc.bar_index,
+             style     = label.style_label_left,
+             color     = color.new(color.blue, 0),
+             textcolor = color.white,
+             size      = size.small)
+
+// ═════════════════════════════════════════════════════════════
+// ░░ BAR COLOR (RSI EXTREME) ░░
+// ═════════════════════════════════════════════════════════════
+color calcBarColor = rsi_series <= rsiLoTh ? color.new(color.black, 0) :
+                     rsi_series > 85.0 ? color.new(#00FFFF, 0) :
+                     rsi_series >= rsiHiTh ? color.new(color.red, 0) :
+                     (rsi_series >= 45.0 ? color.new(#10a510, 0) : color.new(#FFFFFF, 0))
+barcolor(show_bar_color ? calcBarColor : na, title="RSI Extreme Bar Color")
+
+// ═════════════════════════════════════════════════════════════
+// ░░ WATERMARK (TOP CENTER) ░░
+// ═════════════════════════════════════════════════════════════
+var table wm = table.new(position.top_center, 1, 1)
+if barstate.islast
+    table.clear(wm, 0, 0, 0, 0)
+    string formattedDate = (dayofmonth < 10 ? "0" : "") + str.tostring(dayofmonth) + "/" + (month < 10 ? "0" : "") + str.tostring(month) + "/" + str.tostring(year)
+    table.cell(wm, 0, 0, "﷽\nAIO-DC&L\n" + formattedDate, text_color=color.new(#4dc9f6, 20), text_size=size.large, text_halign=text.align_center, bgcolor=C_TRANSP)
+
+// ═════════════════════════════════════════════════════════════
+// ░░ DEVELOPER CREDIT (BOTTOM CENTER) ░░
+// ═════════════════════════════════════════════════════════════
+var table dev = table.new(position.bottom_center, 1, 2)
+[rsiPD, rsiLV] = request.security(syminfo.tickerid, "D", [ta.rsi(close, 14)[1], ta.rsi(close, 14)], lookahead=barmerge.lookahead_on)
+
+f_rsiStat(float r) =>
+    na(r) ? "N/A" : r < 40.0 ? "BR" : r < 51.0 ? "FL" : r < 66.0 ? "BL" : r < 86.0 ? "X-BL" : "EX"
+
+f_rsiCol(float r) =>
+    na(r) ? color.gray : r < 40.0 ? color.red : r < 51.0 ? color.gray : r < 66.0 ? color.green : r < 86.0 ? color.aqua : color.orange
+
+if barstate.islast
+    table.clear(dev, 0, 0, 0, 1)
+    if show_rsi_table
+        string rsiTxt = "D " + (na(rsiPD) ? "N/A" : str.tostring(rsiPD, "0.0")) + "/" + (na(rsiLV) ? "N/A" : str.tostring(rsiLV, "0.0")) + " " + f_rsiStat(rsiLV) + " | " + timeframe.period + " " + (na(rsi_series) ? "N/A" : str.tostring(rsi_series, "0.0")) + " " + f_rsiStat(rsi_series)
+        table.cell(dev, 0, 0, rsiTxt, text_color=f_rsiCol(rsiLV), text_size=size.normal, text_halign=text.align_center, bgcolor=C_TRANSP)
+    table.cell(dev, 0, 1, "Developed By Ghazi Abbas Haider", text_color=INFO_BLUE, text_size=size.normal, text_halign=text.align_center, bgcolor=C_TRANSP)

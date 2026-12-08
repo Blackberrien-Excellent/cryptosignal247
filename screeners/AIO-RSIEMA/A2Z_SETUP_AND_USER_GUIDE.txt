@@ -1,0 +1,248 @@
+================================================================================
+           AIO-XRO CRYPTO FUTURES SCREENER - COMPLETE A TO Z GUIDE
+               (Beginner to Advanced Installation & Usage Manual)
+================================================================================
+Author / Developer : Ghazi Abbas Haider
+Telegram           : https://t.me/CryptoPremiumLab
+TradingView        : https://www.tradingview.com/u/Blueberrien-Excellent
+Facebook           : https://www.facebook.com/share/1En4Kxkwn3/
+================================================================================
+
+*** SAB SE AASAN TAREEQA (1-CLICK AUTO SETUP): ***
+Agar aap kisi newbie ko ye script dete hain ya khud pehli dafa use kar rahe hain:
+Sirf "1_CLICK_AUTO_SETUP.bat" par DOUBLE CLICK karein!
+Yeh file khud check karegi:
+1. Agar Python nahi hai toh official Python download aur install karegi.
+2. Tamam zaroori libraries (ccxt, pandas, ta, aiohttp) khud install karegi.
+3. Setup verify karegi aur screener ready kar degi!
+
+Agar aap manual steps dekhna chahte hain, toh niche diye gaye steps follow karein.
+
+--------------------------------------------------------------------------------
+TABLE OF CONTENTS:
+--------------------------------------------------------------------------------
+STEP 1: Python Download & Installation (Most Important Step)
+STEP 2: Command Prompt (CMD) / PowerShell Kholein
+STEP 3: Python & Pip Check Karein
+STEP 4: Required Python Libraries Install Karein (1-Click & Manual)
+STEP 5: Screener Folder Ki Files Ki Tafseel (Overview)
+STEP 6: Screener Run Karne Ka Tareeqa (4 Preset Launchers)
+STEP 7: HTML Live Report Kaise Dekhein Aur Use Karein
+STEP 8: Settings & Customization (Exchange, RSI, EMA, Workers)
+STEP 9: Troubleshooting / Common Problems Ka Solution
+--------------------------------------------------------------------------------
+
+
+================================================================================
+STEP 1: PYTHON DOWNLOAD AUR INSTALL KAREIN
+================================================================================
+Agar aapke computer me pehle se Python install nahi hai:
+
+1. Apne browser me ye official link open karein:
+   https://www.python.org/downloads/
+
+2. "Download Python (Version 3.11 ya 3.12)" par click karke installer download karein.
+
+3. Installer file (.exe) par double click karke run karein.
+
+*** BOHT ZAROORI STEP (IMPORTANT CHECKBOX): ***
+Installation screen par sab se niche ek checkbox hoga:
+[x] "Add python.exe to PATH"   <-- IS PAR TICK LAGANA LAZMI HAI!
+Agar aap is par tick nahi lagayenge toh CMD/Terminal me python command nahi chalegi.
+
+4. Checkbox tick karne ke baad "Install Now" par click karein.
+5. Installation complete hone ke baad "Close" par click kar dein.
+
+
+================================================================================
+STEP 2: COMMAND PROMPT (CMD) YA POWERSHELL KHOLEIN
+================================================================================
+1. Apne keyboard par "Windows Key + R" dabayein (Run dialog khulega).
+2. "cmd" ya "powershell" likhein aur Enter press karein.
+   (Ya Start Menu me jakar "cmd" search karke open kar lein).
+
+
+================================================================================
+STEP 3: PYTHON AUR PIP VERIFY KAREIN
+================================================================================
+Terminal (CMD ya PowerShell) me ye commands likh kar check karein:
+
+Command:
+python --version
+
+Expected Result:
+Python 3.11.x (ya 3.12.x)
+
+Command:
+pip --version
+
+Expected Result:
+pip 24.x from ...
+
+
+================================================================================
+STEP 4: REQUIRED LIBRARIES INSTALL KAREIN
+================================================================================
+Screener chalane ke liye 4 libraries zaroori hain:
+1. ccxt       (Crypto Exchange API connector & real-time market data)
+2. pandas     (DataFrames & price manipulation)
+3. ta         (Technical Analysis library - RSI, EMA, etc.)
+4. aiohttp    (High-speed asynchronous 25x parallel networking)
+
+DO (2) TARIQY HAIN INSTALL KARNE KE:
+
+--- TAREEQA A: 1-CLICK AUTOMATIC INSTALLATION (EASIEST) ---
+Aapke folder me "Install_Requirements.bat" file mojood hai.
+Sirf us file par Double Click karein!
+Wo khud hi pip upgrade karega aur saari required libraries install kar dega!
+
+--- TAREEQA B: MANUAL CMD / POWERSHELL SE ---
+Agar aap terminal se khud install karna chahte hain, toh terminal me ye commands
+run karein:
+
+pip install --upgrade pip
+pip install -r requirements.txt
+
+Ya direct single command se install karein:
+pip install ccxt pandas ta aiohttp
+
+
+================================================================================
+STEP 5: FOLDER KI FILES KA TAARUF (FILE OVERVIEW)
+================================================================================
+Aapke Crypto_Screener folder me ye files hain:
+
+1. crypto_screener.py
+   -> Main Python Engine jisme high-speed async 25-worker engine, Binance/MEXC
+      futures market fetcher, RSI & EMA calculation, aur HTML report generator
+      code hai.
+
+2. Run_Scan_Top100.bat
+   -> Sirf Top 100 Volume Binance Futures coins ko scan karne ka 1-click launcher.
+      Speed: ~9 seconds!
+
+3. Run_Scan_All_Futures.bat
+   -> Poora Binance Futures section (~760 coins) scan karne ka 1-click launcher.
+      Speed: ~35-40 seconds!
+
+4. Run_Scan_Extreme_Low_RSI.bat
+   -> 1H RSI <= 25.0 (Extreme Oversold Reversals) scan karne ka 1-click launcher.
+      Duniya bhar ke futures pairs me se oversold bounce coins dhoondta hai.
+
+5. Run_Scan_Extreme_High_RSI.bat
+   -> 1H RSI >= 85.0 (Extreme Overbought Parabolics) scan karne ka 1-click launcher.
+      Super-extended aur parabolic momentum coins filter karta hai.
+
+6. Run_Screener.bat
+   -> Interactive launcher (Terminal me menu show karta hai jahan se aap 1, 2, 3, 4
+      select kar sakte hain).
+
+7. Install_Requirements.bat
+   -> 1-click library installer.
+
+8. screener_latest_report.html
+   -> Hamesha latest scan ka mukammal dark-themed interactive HTML dashboard.
+
+9. reports/ (Folder)
+   -> Har scan ka timestamped permanent record yahan save hota hai taake aap
+      purane records bhi dekh sakein.
+
+
+================================================================================
+STEP 6: SCREENER RUN KARNE KA TAREEQA
+================================================================================
+Aapko kisi coding ki zaroorat nahi! Bas inme se jo scan aapko chahiye us .bat file
+par Double-Click karein:
+
+1. Agar Top 100 volume pairs dekhne hain:
+   -> Double click: Run_Scan_Top100.bat
+
+2. Agar Poora Binance market (~760 coins) scan karna hai:
+   -> Double click: Run_Scan_All_Futures.bat
+
+3. Agar Extreme Oversold coins (1H RSI <= 25) dhoondne hain:
+   -> Double click: Run_Scan_Extreme_Low_RSI.bat
+
+4. Agar Extreme Overbought coins (1H RSI >= 85) dhoondne hain:
+   -> Double click: Run_Scan_Extreme_High_RSI.bat
+
+5. Agar Menu dekh kar select karna hai:
+   -> Double click: Run_Screener.bat
+
+
+Terminal me live progress bar chalega:
+Progress: [760/760] (100.0%) | Matches: 28 | Concurrency: 25 active...
+Scan mukammal hote hi browser me report automatically open ho jayegi!
+
+
+================================================================================
+STEP 7: HTML REPORT KAISE USE KAREIN
+================================================================================
+Jab report khulegi:
+1. Header:
+   - Scan ka waqt (UTC).
+   - Total Scanned coins aur Matches count.
+   - Professional RED DISCLAIMER banner.
+   - Developer ke direct links (Telegram, TradingView, Facebook).
+
+2. Real-Time Filters:
+   - "Filter Symbol" box me koi bhi coin ka naam type karein (e.g. BTC, SOL, DOGE).
+   - "Min 30M RSI" se filter adjust karein.
+
+3. Clickable Rows (Deep Analysis):
+   - Table me kisi bhi row par click karein -> Neeche expandable box open hoga
+     jisme exact 1H RSI, 30M RSI, EMA 100 High, aur EMA 100 Low levels likhe
+     honge.
+   - Har row ke aakhir me "Chart" button hai, us par click karne se direct
+     Binance Futures ya TradingView live chart open ho jata hai.
+
+
+================================================================================
+STEP 8: ADVANCED SETTINGS (CUSTOMIZATION)
+================================================================================
+Agar aap settings change karna chahte hain, toh "crypto_screener.py" ko Notepad
+ya kisi bhi editor me open karein. Top par Configuration block mojood hai:
+
+EXCHANGE_NAME = 'binance'     # Options: 'binance' ya 'mexc'
+CONCURRENCY_LIMIT = 25        # Ek waqt me kitne symbols scan karein (Default 25)
+RSI_1H_THRESHOLD = 50.0       # 1H RSI threshold
+RSI_30M_THRESHOLD = 55.0      # 30M RSI threshold
+EMA_PERIOD = 100              # EMA channel period (Default 100)
+
+
+================================================================================
+STEP 9: TROUBLESHOOTING (COMMON PROBLEMS & SOLUTIONS)
+================================================================================
+
+MASLA 1: "python is not recognized as an internal or external command"
+HAL:
+Aapne Python install karte waqt "Add Python to PATH" par tick nahi lagaya tha.
+Python installer dobara run karein, "Modify" par click karein aur "Add to PATH"
+checkbox ko check kar dein.
+
+MASLA 2: "ModuleNotFoundError: No module named 'ccxt'" (ya pandas/ta/aiohttp)
+HAL:
+Libraries install nahi huin. Folder me mojood "Install_Requirements.bat" par
+double click karein, ya CMD me ye likhein:
+pip install ccxt pandas ta aiohttp
+
+MASLA 3: Internet Connection / Exchange Timeout
+HAL:
+Apna internet connection check karein. Agar aapka ISP Binance ko block karta ho,
+toh VPN ya Cloudflare 1.1.1.1 WARP use karein.
+
+MASLA 4: Browser report automatically open nahi hoti
+HAL:
+Folder me mojood "screener_latest_report.html" par right click karke
+"Open with" -> Chrome ya Edge select karein.
+
+
+================================================================================
+DISCLAIMER:
+================================================================================
+This software is developed strictly for educational, research, and technical
+analysis purposes only. It is NOT financial or trading advice. Cryptocurrency
+futures trading involves significant risk of capital loss. Always use proper
+risk management and do your own research (DYOR).
+================================================================================
+

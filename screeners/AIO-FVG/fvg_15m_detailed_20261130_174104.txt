@@ -1,0 +1,518 @@
+=====================================================================================
+       MOST RECENT 15M FVG COINS LIST - 2026-11-30 12:41:04 UTC
+       Total Coins with Active 15M FVG: 512
+=====================================================================================
+COIN            | TYPE       | AGE        | FVG RANGE (LOW - HIGH)       | FILL %  
+-------------------------------------------------------------------------------------
+A               | BULLISH    | 21m        | 0.06284 - 0.06294            | 0.0%    
+AAVE            | BULLISH    | 21m        | 92.1900 - 92.3100            | 0.0%    
+ARC             | BEARISH    | 22m        | 0.02732 - 0.02748            | 0.0%    
+ARK             | BEARISH    | 22m        | 0.12330 - 0.12360            | 0.0%    
+BANANA          | BULLISH    | 22m        | 2.6000 - 2.6010              | 0.0%    
+BASED           | BULLISH    | 22m        | 0.03959 - 0.04035            | 0.0%    
+BEAMX           | BEARISH    | 22m        | 0.00291000 - 0.00291200      | 0.0%    
+BR              | BEARISH    | 22m        | 0.35970 - 0.36030            | 0.0%    
+CFG             | BEARISH    | 23m        | 0.05382 - 0.05383            | 0.0%    
+CKB             | BULLISH    | 23m        | 0.00079250 - 0.00079400      | 0.0%    
+DEXE            | BEARISH    | 23m        | 1.0990 - 1.1040              | 0.0%    
+EUL             | BEARISH    | 23m        | 1.2100 - 1.2122              | 0.0%    
+GMX             | BULLISH    | 23m        | 8.4630 - 8.4930              | 0.0%    
+GRIFFAIN        | BULLISH    | 23m        | 0.01022 - 0.01023            | 0.0%    
+H               | BEARISH    | 23m        | 0.00805000 - 0.00809000      | 0.0%    
+HEI             | BEARISH    | 23m        | 0.08207 - 0.08229            | 0.0%    
+HOLO            | BULLISH    | 23m        | 0.03883 - 0.03895            | 0.0%    
+HOME            | BEARISH    | 23m        | 0.00418200 - 0.00418600      | 0.0%    
+HYPE            | BULLISH    | 23m        | 65.1200 - 65.3010            | 0.0%    
+INX             | BEARISH    | 23m        | 0.00452000 - 0.00452300      | 0.0%    
+JCT             | BEARISH    | 24m        | 0.00137400 - 0.00140900      | 0.0%    
+JST             | BULLISH    | 24m        | 0.15944 - 0.15963            | 0.0%    
+KAVA            | BULLISH    | 24m        | 0.02720 - 0.02723            | 0.0%    
+KITE            | BEARISH    | 24m        | 0.12127 - 0.12161            | 0.0%    
+LAB             | BULLISH    | 24m        | 0.03276 - 0.03284            | 0.0%    
+LISTA           | BULLISH    | 24m        | 0.09633 - 0.09687            | 0.0%    
+LIT             | BULLISH    | 24m        | 2.8287 - 2.8314              | 0.0%    
+METIS           | BEARISH    | 24m        | 2.1120 - 2.1130              | 0.0%    
+NIGHT           | BEARISH    | 24m        | 0.05100 - 0.05149            | 0.0%    
+Q               | BEARISH    | 24m        | 0.02492 - 0.02501            | 0.0%    
+RAVE            | BEARISH    | 24m        | 0.11240 - 0.11280            | 0.0%    
+RAYSOL          | BULLISH    | 24m        | 1.3128 - 1.3134              | 0.0%    
+ROBO            | BEARISH    | 24m        | 0.00332600 - 0.00334500      | 0.0%    
+RUNE            | BULLISH    | 25m        | 0.56670 - 0.56810            | 0.0%    
+SHELL           | BULLISH    | 25m        | 0.02906 - 0.02909            | 0.0%    
+SKL             | BULLISH    | 25m        | 0.00273800 - 0.00274000      | 0.0%    
+SOL             | BULLISH    | 25m        | 71.0700 - 71.0900            | 0.0%    
+SPACE           | BULLISH    | 25m        | 0.00490600 - 0.00495100      | 0.0%    
+SPORTFUN        | BULLISH    | 25m        | 0.01168 - 0.01172            | 0.0%    
+SSV             | BULLISH    | 25m        | 2.2740 - 2.2940              | 0.0%    
+THE             | BULLISH    | 25m        | 0.02809 - 0.02815            | 0.0%    
+TRUST           | BULLISH    | 25m        | 0.05194 - 0.05200            | 0.0%    
+VANA            | BULLISH    | 25m        | 0.58110 - 0.58850            | 0.0%    
+VVV             | BULLISH    | 25m        | 24.9260 - 24.9560            | 0.0%    
+XTZ             | BULLISH    | 25m        | 0.22170 - 0.22180            | 0.0%    
+ZEC             | BULLISH    | 25m        | 762.8700 - 763.2300          | 0.0%    
+1000BONK        | BEARISH    | 36m        | 0.00207800 - 0.00208000      | 0.0%    
+ACE             | BEARISH    | 36m        | 0.07379 - 0.07418            | 0.0%    
+AIA             | BEARISH    | 36m        | 0.06412 - 0.06434            | 0.0%    
+AIGENSYN        | BULLISH    | 36m        | 0.01548 - 0.01556            | 65.2%   
+ALLO            | BULLISH    | 37m        | 0.11175 - 0.11185            | 0.0%    
+ANIME           | BULLISH    | 37m        | 0.00217300 - 0.00217400      | 0.0%    
+ARIA            | BULLISH    | 37m        | 0.34904 - 0.35173            | 0.0%    
+ASTER           | BEARISH    | 37m        | 0.47170 - 0.47560            | 20.4%   
+AVAAI           | BEARISH    | 37m        | 0.00705800 - 0.00710900      | 1.9%    
+BAS             | BULLISH    | 37m        | 0.01254 - 0.01254            | 0.0%    
+BERA            | BULLISH    | 37m        | 0.07280 - 0.07330            | 0.0%    
+BLUR            | BEARISH    | 37m        | 0.00393200 - 0.00393400      | 0.0%    
+CAP             | BEARISH    | 38m        | 0.08678 - 0.08728            | 0.0%    
+COLLECT         | BEARISH    | 38m        | 0.02685 - 0.02701            | 0.0%    
+COOKIE          | BEARISH    | 38m        | 0.00776300 - 0.00778500      | 0.0%    
+COTI            | BEARISH    | 38m        | 0.00818600 - 0.00819300      | 0.0%    
+DOS             | BULLISH    | 38m        | 0.07400 - 0.07420            | 60.0%   
+EDU             | BULLISH    | 38m        | 0.04616 - 0.04625            | 0.0%    
+EIGEN           | BEARISH    | 38m        | 0.09980 - 0.10000            | 0.0%    
+ENSO            | BULLISH    | 38m        | 0.35460 - 0.35630            | 63.8%   
+FF              | BEARISH    | 38m        | 0.08346 - 0.08411            | 0.0%    
+FIGHT           | BULLISH    | 38m        | 0.01515 - 0.01665            | 0.0%    
+HOT             | BULLISH    | 38m        | 0.00032460 - 0.00032470      | 50.0%   
+HYPER           | BULLISH    | 38m        | 0.03815 - 0.03817            | 86.7%   
+IDOL            | BEARISH    | 38m        | 0.02499 - 0.02583            | 0.0%    
+PHA             | BEARISH    | 39m        | 0.02850 - 0.02851            | 0.0%    
+POL             | BEARISH    | 39m        | 0.07524 - 0.07540            | 0.0%    
+PROM            | BULLISH    | 39m        | 4.5010 - 4.5160              | 0.0%    
+RVN             | BEARISH    | 40m        | 0.00083400 - 0.00083500      | 0.0%    
+SIGN            | BULLISH    | 40m        | 0.00856300 - 0.00857200      | 18.2%   
+TA              | BEARISH    | 40m        | 0.11215 - 0.11262            | 14.5%   
+UMA             | BEARISH    | 40m        | 0.22890 - 0.22930            | 0.0%    
+ZETA            | BEARISH    | 40m        | 0.02838 - 0.02841            | 0.0%    
+牛来              | BEARISH    | 41m        | 0.04583 - 0.04588            | 0.0%    
+龙虾              | BEARISH    | 41m        | 0.01398 - 0.01403            | 0.0%    
+1000LUNC        | BULLISH    | 51m        | 0.04558 - 0.04610            | 0.0%    
+1000XEC         | BEARISH    | 51m        | 0.00506600 - 0.00507400      | 0.0%    
+4               | BEARISH    | 51m        | 0.00864700 - 0.00866000      | 0.0%    
+ACH             | BEARISH    | 51m        | 0.00354600 - 0.00354700      | 0.0%    
+ADA             | BEARISH    | 51m        | 0.14390 - 0.14420            | 25.0%   
+AERO            | BEARISH    | 51m        | 0.37990 - 0.38070            | 0.0%    
+AGT             | BULLISH    | 51m        | 0.01342 - 0.01350            | 0.0%    
+ALGO            | BEARISH    | 52m        | 0.07739 - 0.07742            | 78.6%   
+AR              | BEARISH    | 52m        | 2.1880 - 2.1900              | 0.0%    
+ARB             | BEARISH    | 52m        | 0.10847 - 0.10875            | 0.0%    
+ARPA            | BEARISH    | 52m        | 0.00763200 - 0.00763400      | 50.0%   
+AVAX            | BEARISH    | 52m        | 6.4020 - 6.4180              | 11.1%   
+AWE             | BEARISH    | 52m        | 0.05055 - 0.05066            | 0.0%    
+BCH             | BEARISH    | 52m        | 209.1700 - 209.8400          | 29.5%   
+BIGTIME         | BEARISH    | 52m        | 0.00438300 - 0.00439500      | 0.0%    
+BLUAI           | BEARISH    | 52m        | 0.00594000 - 0.00594400      | 0.0%    
+BNB             | BEARISH    | 52m        | 552.6100 - 552.8700          | 0.0%    
+BTC             | BEARISH    | 52m        | 59,423.40 - 59,566.30        | 31.1%   
+BTW             | BULLISH    | 52m        | 1.4579 - 1.5057              | 0.0%    
+C98             | BEARISH    | 52m        | 0.00871000 - 0.00873000      | 0.0%    
+CAKE            | BEARISH    | 53m        | 1.5369 - 1.5379              | 0.0%    
+CARV            | BEARISH    | 53m        | 0.02265 - 0.02266            | 0.0%    
+CETUS           | BEARISH    | 53m        | 0.01480 - 0.01481            | 50.0%   
+CFX             | BEARISH    | 53m        | 0.03332 - 0.03336            | 0.0%    
+COMP            | BEARISH    | 53m        | 17.8500 - 17.8600            | 0.0%    
+COW             | BEARISH    | 53m        | 0.09690 - 0.09700            | 0.0%    
+CVX             | BEARISH    | 53m        | 1.0900 - 1.0910              | 0.0%    
+DASH            | BEARISH    | 53m        | 35.5900 - 35.6200            | 0.0%    
+ENA             | BEARISH    | 53m        | 0.09991 - 0.09997            | 83.3%   
+ENS             | BEARISH    | 53m        | 3.3270 - 3.3340              | 30.0%   
+ESPORTS         | BULLISH    | 53m        | 0.01032 - 0.01036            | 34.8%   
+ETC             | BEARISH    | 53m        | 5.7280 - 5.7330              | 0.0%    
+ETH             | BEARISH    | 53m        | 1,657.20 - 1,660.91          | 28.4%   
+FLUX            | BEARISH    | 53m        | 0.04899 - 0.04900            | 66.7%   
+GALA            | BEARISH    | 53m        | 0.00135200 - 0.00135400      | 0.0%    
+GRASS           | BULLISH    | 53m        | 0.35300 - 0.36050            | 21.1%   
+GRVT            | BULLISH    | 53m        | 0.08740 - 0.08780            | 0.0%    
+GUN             | BULLISH    | 53m        | 0.00144600 - 0.00145600      | 9.1%    
+HBAR            | BEARISH    | 53m        | 0.05149 - 0.05152            | 57.1%   
+ID              | BEARISH    | 53m        | 0.01939 - 0.01942            | 0.0%    
+INIT            | BULLISH    | 53m        | 0.08975 - 0.09040            | 0.0%    
+IOTA            | BEARISH    | 53m        | 0.03121 - 0.03128            | 0.0%    
+KAS             | BEARISH    | 54m        | 0.02587 - 0.02590            | 0.0%    
+LINEA           | BEARISH    | 54m        | 0.00164600 - 0.00164700      | 83.3%   
+LINK            | BEARISH    | 54m        | 9.0610 - 9.0790              | 10.0%   
+LTC             | BEARISH    | 54m        | 43.1600 - 43.2200            | 45.5%   
+MAV             | BEARISH    | 54m        | 0.00647600 - 0.00647800      | 60.0%   
+MET             | BULLISH    | 54m        | 0.15650 - 0.15720            | 0.0%    
+MEW             | BEARISH    | 54m        | 0.00029970 - 0.00030060      | 0.0%    
+NEAR            | BEARISH    | 54m        | 2.9740 - 2.9780              | 73.3%   
+NEWT            | BEARISH    | 54m        | 0.03411 - 0.03413            | 50.0%   
+NIL             | BEARISH    | 54m        | 0.04157 - 0.04164            | 0.0%    
+NOM             | BEARISH    | 54m        | 0.00118100 - 0.00118200      | 0.0%    
+NOT             | BEARISH    | 54m        | 0.00028100 - 0.00028110      | 0.0%    
+ONG             | BEARISH    | 54m        | 0.05156 - 0.05165            | 0.0%    
+PENDLE          | BEARISH    | 54m        | 1.1756 - 1.1762              | 0.0%    
+PHAROS          | BULLISH    | 54m        | 0.59620 - 0.60290            | 0.0%    
+PUMP            | BEARISH    | 54m        | 0.00265300 - 0.00266100      | 20.0%   
+PUNDIX          | BEARISH    | 54m        | 0.07393 - 0.07395            | 0.0%    
+SAFE            | BULLISH    | 55m        | 0.07902 - 0.07910            | 0.0%    
+SPX             | BEARISH    | 55m        | 0.26980 - 0.27000            | 0.0%    
+STRK            | BEARISH    | 55m        | 0.02909 - 0.02911            | 0.0%    
+SUI             | BEARISH    | 55m        | 0.65200 - 0.65320            | 47.8%   
+SYRUP           | BULLISH    | 55m        | 0.07135 - 0.07142            | 0.0%    
+TAO             | BEARISH    | 55m        | 182.8900 - 183.1000          | 70.8%   
+TIA             | BEARISH    | 55m        | 0.32840 - 0.32860            | 50.0%   
+TNSR            | BEARISH    | 55m        | 0.01840 - 0.01841            | 0.0%    
+UNI             | BEARISH    | 55m        | 4.6510 - 4.6660              | 0.0%    
+US              | BEARISH    | 55m        | 0.00300600 - 0.00301000      | 0.0%    
+USTC            | BEARISH    | 55m        | 0.00387800 - 0.00388000      | 33.3%   
+VET             | BEARISH    | 55m        | 0.00461300 - 0.00461500      | 0.0%    
+VIRTUAL         | BEARISH    | 55m        | 0.35000 - 0.35010            | 75.0%   
+WAL             | BEARISH    | 55m        | 0.02159 - 0.02162            | 50.0%   
+XAI             | BEARISH    | 55m        | 0.00518800 - 0.00520300      | 0.0%    
+XMR             | BEARISH    | 55m        | 384.8000 - 385.0500          | 74.7%   
+XRP             | BEARISH    | 55m        | 0.93840 - 0.93880            | 75.0%   
+ZEN             | BEARISH    | 55m        | 3.6840 - 3.6900              | 0.0%    
+ZRO             | BEARISH    | 56m        | 1.0889 - 1.0967              | 0.0%    
+1000PEPE        | BEARISH    | 1h 6m      | 0.00350290 - 0.00350930      | 45.3%   
+1000SHIB        | BEARISH    | 1h 6m      | 0.00366200 - 0.00367700      | 0.0%    
+1MBABYDOGE      | BEARISH    | 1h 6m      | 0.00024680 - 0.00024700      | 0.0%    
+AEVO            | BEARISH    | 1h 6m      | 0.01578 - 0.01579            | 0.0%    
+ARX             | BULLISH    | 1h 7m      | 0.17690 - 0.17770            | 0.0%    
+AUCTION         | BEARISH    | 1h 7m      | 2.5330 - 2.5360              | 0.0%    
+BANK            | BEARISH    | 1h 7m      | 0.01474 - 0.01482            | 0.0%    
+BAT             | BEARISH    | 1h 7m      | 0.07433 - 0.07439            | 33.3%   
+BB              | BEARISH    | 1h 7m      | 0.00495800 - 0.00496400      | 0.0%    
+BTR             | BULLISH    | 1h 7m      | 0.04050 - 0.04098            | 0.0%    
+CATI            | BEARISH    | 1h 8m      | 0.03665 - 0.03671            | 0.0%    
+CELR            | BEARISH    | 1h 8m      | 0.00187500 - 0.00187700      | 33.3%   
+CRV             | BEARISH    | 1h 8m      | 0.17120 - 0.17150            | 0.0%    
+DOGE            | BEARISH    | 1h 8m      | 0.05821 - 0.05827            | 0.0%    
+DOT             | BEARISH    | 1h 8m      | 0.64170 - 0.64250            | 38.5%   
+DUSK            | BEARISH    | 1h 8m      | 0.06120 - 0.06127            | 0.0%    
+EDEN            | BEARISH    | 1h 8m      | 0.04333 - 0.04337            | 42.9%   
+ERA             | BEARISH    | 1h 8m      | 0.05949 - 0.05950            | 66.7%   
+FET             | BEARISH    | 1h 8m      | 0.12210 - 0.12250            | 20.0%   
+FIL             | BEARISH    | 1h 8m      | 0.51880 - 0.51940            | 0.0%    
+FRAX            | BEARISH    | 1h 8m      | 0.18890 - 0.18920            | 25.0%   
+GOAT            | BEARISH    | 1h 8m      | 0.01184 - 0.01186            | 0.0%    
+GRAM            | BEARISH    | 1h 8m      | 0.95900 - 0.96000            | 0.0%    
+HIVE            | BEARISH    | 1h 8m      | 0.03390 - 0.03395            | 0.0%    
+ILV             | BEARISH    | 1h 8m      | 2.2250 - 2.2310              | 0.0%    
+INJ             | BEARISH    | 1h 8m      | 5.8610 - 5.8660              | 73.7%   
+JTO             | BEARISH    | 1h 9m      | 0.22740 - 0.22800            | 0.0%    
+KAIA            | BEARISH    | 1h 9m      | 0.02742 - 0.02743            | 0.0%    
+KMNO            | BEARISH    | 1h 9m      | 0.02280 - 0.02282            | 0.0%    
+KNC             | BEARISH    | 1h 9m      | 0.09290 - 0.09300            | 0.0%    
+LDO             | BEARISH    | 1h 9m      | 0.23450 - 0.23470            | 0.0%    
+LSK             | BEARISH    | 1h 9m      | 0.13252 - 0.13277            | 39.0%   
+LUMIA           | BEARISH    | 1h 9m      | 0.06176 - 0.06177            | 0.0%    
+MASK            | BEARISH    | 1h 9m      | 0.26520 - 0.26530            | 0.0%    
+MAVIA           | BEARISH    | 1h 9m      | 0.02191 - 0.02197            | 33.3%   
+MOVR            | BEARISH    | 1h 9m      | 0.78990 - 0.79400            | 0.0%    
+NAORIS          | BULLISH    | 1h 9m      | 0.02813 - 0.02814            | 83.3%   
+OG              | BEARISH    | 1h 9m      | 1.6920 - 1.6930              | 0.0%    
+ONE             | BEARISH    | 1h 9m      | 0.00087630 - 0.00087750      | 0.0%    
+ONT             | BEARISH    | 1h 9m      | 0.03373 - 0.03379            | 0.0%    
+ORCA            | BEARISH    | 1h 9m      | 1.2500 - 1.2540              | 0.0%    
+PRL             | BULLISH    | 1h 9m      | 0.06801 - 0.06813            | 0.0%    
+PYTH            | BEARISH    | 1h 9m      | 0.04481 - 0.04488            | 0.0%    
+RENDER          | BEARISH    | 1h 9m      | 1.2800 - 1.2820              | 0.0%    
+S               | BEARISH    | 1h 10m     | 0.02724 - 0.02726            | 0.0%    
+SLP             | BEARISH    | 1h 10m     | 0.00041010 - 0.00041030      | 33.3%   
+SOPH            | BEARISH    | 1h 10m     | 0.00082800 - 0.00082900      | 0.0%    
+STO             | BEARISH    | 1h 10m     | 0.02144 - 0.02145            | 0.0%    
+SUN             | BEARISH    | 1h 10m     | 0.01424 - 0.01425            | 33.3%   
+TUT             | BEARISH    | 1h 10m     | 0.01250 - 0.01252            | 0.0%    
+VTHO            | BEARISH    | 1h 10m     | 0.00041690 - 0.00041780      | 47.1%   
+WLD             | BEARISH    | 1h 10m     | 0.24270 - 0.24320            | 0.0%    
+WOO             | BEARISH    | 1h 10m     | 0.00847000 - 0.00849000      | 0.0%    
+XLM             | BEARISH    | 1h 10m     | 0.12299 - 0.12327            | 0.0%    
+XVG             | BEARISH    | 1h 10m     | 0.00147600 - 0.00147900      | 25.0%   
+AKT             | BEARISH    | 1h 22m     | 0.48690 - 0.48720            | 0.0%    
+BLESS           | BULLISH    | 1h 22m     | 0.01355 - 0.01366            | 0.0%    
+BULLA           | BULLISH    | 1h 22m     | 0.04921 - 0.04953            | 47.5%   
+CROSS           | BULLISH    | 1h 23m     | 0.13019 - 0.13094            | 0.0%    
+CT              | BEARISH    | 1h 23m     | 0.13372 - 0.13422            | 0.0%    
+CTR             | BEARISH    | 1h 23m     | 0.01565 - 0.01567            | 63.6%   
+DODOX           | BEARISH    | 1h 23m     | 0.03846 - 0.03895            | 0.0%    
+FHE             | BULLISH    | 1h 23m     | 0.01602 - 0.01605            | 0.0%    
+O               | BULLISH    | 1h 24m     | 0.52780 - 0.53670            | 0.0%    
+OGN             | BEARISH    | 1h 24m     | 0.01858 - 0.01860            | 0.0%    
+PIEVERSE        | BEARISH    | 1h 24m     | 3.7399 - 3.7717              | 12.6%   
+PROVE           | BEARISH    | 1h 24m     | 0.12890 - 0.13050            | 0.0%    
+SENT            | BULLISH    | 1h 25m     | 0.02337 - 0.02353            | 0.0%    
+SFP             | BEARISH    | 1h 25m     | 0.16620 - 0.16640            | 0.0%    
+SIREN           | BULLISH    | 1h 25m     | 0.02507 - 0.02533            | 7.1%    
+TRADOOR         | BULLISH    | 1h 25m     | 0.64810 - 0.64920            | 0.0%    
+TRIA            | BEARISH    | 1h 25m     | 0.00210900 - 0.00212000      | 35.3%   
+TRX             | BEARISH    | 1h 25m     | 0.29760 - 0.29765            | 75.0%   
+ANKR            | BEARISH    | 1h 37m     | 0.00305200 - 0.00305300      | 0.0%    
+API3            | BEARISH    | 1h 37m     | 0.17420 - 0.17430            | 50.0%   
+BIO             | BEARISH    | 1h 37m     | 0.01456 - 0.01457            | 0.0%    
+CLANKER         | BEARISH    | 1h 38m     | 10.7500 - 10.7700            | 0.0%    
+DOOD            | BEARISH    | 1h 38m     | 0.00133900 - 0.00134100      | 0.0%    
+G               | BEARISH    | 1h 38m     | 0.00277600 - 0.00278700      | 0.0%    
+GLM             | BEARISH    | 1h 38m     | 0.09368 - 0.09369            | 0.0%    
+IRYS            | BEARISH    | 1h 38m     | 0.01417 - 0.01420            | 0.0%    
+KGEN            | BEARISH    | 1h 39m     | 0.08310 - 0.08331            | 0.0%    
+MARSCOIN        | BEARISH    | 1h 39m     | 0.03375 - 0.03395            | 37.5%   
+MON             | BEARISH    | 1h 39m     | 0.00927000 - 0.00930000      | 50.0%   
+ROSE            | BEARISH    | 1h 39m     | 0.00434800 - 0.00435400      | 0.0%    
+SQD             | BEARISH    | 1h 40m     | 0.01115 - 0.01117            | 0.0%    
+USUAL           | BULLISH    | 1h 40m     | 0.01170 - 0.01170            | 96.4%   
+ZEST            | BEARISH    | 1h 40m     | 0.11209 - 0.11234            | 0.0%    
+AIN             | BEARISH    | 1h 51m     | 0.09761 - 0.09769            | 75.8%   
+GWEI            | BEARISH    | 1h 53m     | 0.00916000 - 0.00922000      | 0.0%    
+HUMA            | BULLISH    | 1h 53m     | 0.00646700 - 0.00648900      | 63.3%   
+JELLYJELLY      | BEARISH    | 1h 54m     | 0.03859 - 0.03868            | 40.0%   
+JOE             | BEARISH    | 1h 54m     | 0.01986 - 0.01988            | 0.0%    
+PEOPLE          | BULLISH    | 1h 54m     | 0.00492800 - 0.00492900      | 95.7%   
+RARE            | BEARISH    | 1h 54m     | 0.01050 - 0.01052            | 50.0%   
+SCR             | BEARISH    | 1h 55m     | 0.01653 - 0.01654            | 50.0%   
+TAIKO           | BEARISH    | 1h 55m     | 0.05904 - 0.05906            | 0.0%    
+TOWNS           | BEARISH    | 1h 55m     | 0.00090900 - 0.00091100      | 0.0%    
+TRB             | BEARISH    | 1h 55m     | 12.9300 - 12.9350            | 0.0%    
+USDC            | BULLISH    | 1h 55m     | 1.0005 - 1.0006              | 0.0%    
+USELESS         | BULLISH    | 1h 55m     | 0.07808 - 0.07820            | 14.3%   
+AIOT            | BEARISH    | 2h 7m      | 0.08860 - 0.08902            | 0.0%    
+BREV            | BEARISH    | 2h 7m      | 0.05372 - 0.05394            | 29.0%   
+DOGS            | BULLISH    | 2h 8m      | 0.00002369 - 0.00002370      | 0.0%    
+1000000MOG      | BULLISH    | 2h 21m     | 0.08179 - 0.08180            | 83.3%   
+1000CHEEMS      | BULLISH    | 2h 21m     | 0.00028530 - 0.00028630      | 0.0%    
+2Z              | BULLISH    | 2h 21m     | 0.01603 - 0.01606            | 40.0%   
+AGLD            | BULLISH    | 2h 21m     | 0.13170 - 0.13180            | 80.0%   
+ALT             | BULLISH    | 2h 22m     | 0.00427500 - 0.00428000      | 54.5%   
+AVA             | BULLISH    | 2h 22m     | 0.23780 - 0.23810            | 0.0%    
+AXS             | BULLISH    | 2h 22m     | 0.61460 - 0.61640            | 45.5%   
+BEAT            | BULLISH    | 2h 22m     | 0.05981 - 0.05999            | 33.3%   
+BEL             | BULLISH    | 2h 22m     | 0.08145 - 0.08153            | 76.5%   
+BSV             | BULLISH    | 2h 22m     | 14.0600 - 14.0900            | 25.0%   
+DIA             | BULLISH    | 2h 23m     | 0.11640 - 0.11660            | 33.3%   
+DYDX            | BULLISH    | 2h 23m     | 0.06962 - 0.06986            | 0.0%    
+EDGE            | BULLISH    | 2h 23m     | 0.24260 - 0.24280            | 0.0%    
+EGLD            | BULLISH    | 2h 23m     | 2.1750 - 2.1810              | 45.5%   
+ETHFI           | BULLISH    | 2h 23m     | 0.41120 - 0.41250            | 0.0%    
+FARTCOIN        | BULLISH    | 2h 23m     | 0.07950 - 0.07960            | 75.0%   
+FORM            | BULLISH    | 2h 23m     | 0.16480 - 0.16750            | 3.6%    
+ICP             | BULLISH    | 2h 23m     | 1.9270 - 1.9350              | 27.3%   
+IMX             | BULLISH    | 2h 23m     | 0.09040 - 0.09070            | 57.1%   
+IOST            | BULLISH    | 2h 23m     | 0.00056700 - 0.00056840      | 60.0%   
+JASMY           | BULLISH    | 2h 24m     | 0.00302300 - 0.00303700      | 12.5%   
+KAITO           | BULLISH    | 2h 24m     | 0.15160 - 0.15240            | 33.3%   
+KSM             | BULLISH    | 2h 24m     | 2.4640 - 2.4700              | 53.8%   
+LA              | BULLISH    | 2h 24m     | 0.03890 - 0.03891            | 94.4%   
+LUNA2           | BULLISH    | 2h 24m     | 0.03063 - 0.03069            | 33.3%   
+MANA            | BULLISH    | 2h 24m     | 0.05435 - 0.05469            | 0.0%    
+ME              | BULLISH    | 2h 24m     | 0.03237 - 0.03245            | 60.0%   
+MEGA            | BULLISH    | 2h 24m     | 0.03738 - 0.03742            | 33.3%   
+MUBARAK         | BULLISH    | 2h 24m     | 0.02293 - 0.02304            | 21.4%   
+NEIRO           | BULLISH    | 2h 24m     | 0.00004639 - 0.00004655      | 27.3%   
+NEO             | BULLISH    | 2h 24m     | 1.4960 - 1.5020              | 0.0%    
+OP              | BULLISH    | 2h 24m     | 0.06856 - 0.06859            | 90.6%   
+ORDI            | BULLISH    | 2h 24m     | 2.5480 - 2.5550              | 0.0%    
+PARTI           | BULLISH    | 2h 24m     | 0.04015 - 0.04221            | 17.9%   
+PNUT            | BULLISH    | 2h 24m     | 0.02614 - 0.02619            | 44.4%   
+QTUM            | BULLISH    | 2h 24m     | 0.61990 - 0.62090            | 61.5%   
+RED             | BULLISH    | 2h 24m     | 0.09730 - 0.09770            | 20.0%   
+RLC             | BULLISH    | 2h 24m     | 0.30400 - 0.30510            | 0.0%    
+RSR             | BULLISH    | 2h 25m     | 0.00122100 - 0.00122200      | 75.0%   
+SAHARA          | BULLISH    | 2h 25m     | 0.00428000 - 0.00429700      | 55.3%   
+STX             | BULLISH    | 2h 25m     | 0.25620 - 0.25640            | 83.3%   
+SUPER           | BULLISH    | 2h 25m     | 0.11306 - 0.11325            | 59.6%   
+T               | BULLISH    | 2h 25m     | 0.00380100 - 0.00381000      | 0.0%    
+THETA           | BULLISH    | 2h 25m     | 0.13010 - 0.13030            | 80.0%   
+TURBO           | BULLISH    | 2h 25m     | 0.00057240 - 0.00057470      | 14.8%   
+WIF             | BULLISH    | 2h 25m     | 0.13640 - 0.13680            | 42.9%   
+XPL             | BULLISH    | 2h 25m     | 0.04544 - 0.04545            | 93.3%   
+ZAMA            | BEARISH    | 2h 25m     | 0.05250 - 0.05268            | 28.0%   
+ZK              | BULLISH    | 2h 25m     | 0.00590500 - 0.00591600      | 80.4%   
+ZKC             | BULLISH    | 2h 26m     | 0.02095 - 0.02097            | 71.4%   
+ZKP             | BULLISH    | 2h 26m     | 0.02689 - 0.02703            | 12.5%   
+我踏马来了           | BULLISH    | 2h 26m     | 0.00708000 - 0.00708900      | 40.0%   
+0G              | BULLISH    | 2h 36m     | 0.09880 - 0.09910            | 0.0%    
+1000CAT         | BULLISH    | 2h 36m     | 0.00138000 - 0.00138800      | 38.5%   
+1000SATS        | BULLISH    | 2h 36m     | 0.00000714 - 0.00000715      | 0.0%    
+1INCH           | BULLISH    | 2h 36m     | 0.05419 - 0.05421            | 0.0%    
+AIO             | BULLISH    | 2h 36m     | 0.02850 - 0.02870            | 4.8%    
+APE             | BULLISH    | 2h 37m     | 0.06840 - 0.06880            | 0.0%    
+ASR             | BULLISH    | 2h 37m     | 0.64510 - 0.64540            | 50.0%   
+ASTR            | BULLISH    | 2h 37m     | 0.00430700 - 0.00432100      | 0.0%    
+AVNT            | BULLISH    | 2h 37m     | 0.06000 - 0.06009            | 82.7%   
+BANANAS31       | BULLISH    | 2h 37m     | 0.00464200 - 0.00464400      | 81.8%   
+BARD            | BULLISH    | 2h 37m     | 0.07040 - 0.07050            | 50.0%   
+BRETT           | BULLISH    | 2h 37m     | 0.00302700 - 0.00303600      | 0.0%    
+CC              | BULLISH    | 2h 38m     | 0.07407 - 0.07413            | 25.0%   
+CHZ             | BULLISH    | 2h 38m     | 0.00840000 - 0.00842000      | 0.0%    
+DOLO            | BULLISH    | 2h 38m     | 0.01774 - 0.01780            | 33.3%   
+DYM             | BULLISH    | 2h 38m     | 0.01062 - 0.01064            | 33.3%   
+FLOW            | BULLISH    | 2h 38m     | 0.01418 - 0.01422            | 66.7%   
+GMT             | BULLISH    | 2h 38m     | 0.00509400 - 0.00509800      | 42.9%   
+HEMI            | BULLISH    | 2h 38m     | 0.00308900 - 0.00309600      | 53.3%   
+HMSTR           | BULLISH    | 2h 38m     | 0.00011410 - 0.00011440      | 0.0%    
+IN              | BULLISH    | 2h 38m     | 0.02091 - 0.02101            | 0.0%    
+MEME            | BULLISH    | 2h 39m     | 0.00028410 - 0.00028420      | 75.0%   
+MIRA            | BULLISH    | 2h 39m     | 0.02990 - 0.02993            | 78.6%   
+NMR             | BULLISH    | 2h 39m     | 6.9670 - 6.9820              | 0.0%    
+OPEN            | BULLISH    | 2h 39m     | 0.07560 - 0.07570            | 0.0%    
+PLUME           | BULLISH    | 2h 39m     | 0.01009 - 0.01010            | 0.0%    
+POLYX           | BULLISH    | 2h 39m     | 0.02505 - 0.02506            | 75.0%   
+RE              | BULLISH    | 2h 39m     | 0.22090 - 0.22500            | 35.9%   
+RIVER           | BULLISH    | 2h 39m     | 0.53430 - 0.53810            | 0.0%    
+SAND            | BULLISH    | 2h 40m     | 0.03320 - 0.03336            | 23.8%   
+SANTOS          | BULLISH    | 2h 40m     | 0.32090 - 0.32140            | 68.7%   
+SKR             | BULLISH    | 2h 40m     | 0.00924900 - 0.00926100      | 52.0%   
+SNX             | BULLISH    | 2h 40m     | 0.14070 - 0.14110            | 0.0%    
+SPK             | BULLISH    | 2h 40m     | 0.01184 - 0.01185            | 50.0%   
+SUSHI           | BULLISH    | 2h 40m     | 0.14440 - 0.14470            | 25.0%   
+TURTLE          | BULLISH    | 2h 40m     | 0.02820 - 0.02836            | 30.4%   
+XVS             | BULLISH    | 2h 40m     | 2.2380 - 2.2430              | 16.7%   
+YB              | BEARISH    | 2h 40m     | 0.07633 - 0.07644            | 0.0%    
+ZBT             | BULLISH    | 2h 40m     | 0.05056 - 0.05063            | 50.0%   
+ZRX             | BULLISH    | 2h 41m     | 0.07800 - 0.07820            | 33.3%   
+币安人生            | BULLISH    | 2h 41m     | 0.45150 - 0.45370            | 0.0%    
+APR             | BEARISH    | 2h 52m     | 0.02987 - 0.02995            | 33.3%   
+ESP             | BULLISH    | 2h 53m     | 0.07413 - 0.07417            | 60.0%   
+LQTY            | BEARISH    | 2h 54m     | 0.13510 - 0.13530            | 71.4%   
+OPG             | BEARISH    | 2h 54m     | 0.14890 - 0.14900            | 92.3%   
+TRUMP           | BULLISH    | 2h 55m     | 0.69400 - 0.69600            | 0.0%    
+BABY            | BULLISH    | 3h 7m      | 0.00858100 - 0.00861000      | 71.8%   
+CYBER           | BEARISH    | 3h 8m      | 0.19030 - 0.19100            | 0.0%    
+GPS             | BULLISH    | 3h 8m      | 0.00844900 - 0.00845400      | 0.0%    
+MANTA           | BEARISH    | 3h 9m      | 0.03458 - 0.03467            | 25.0%   
+MANTRA          | BULLISH    | 3h 9m      | 0.00188100 - 0.00188400      | 25.0%   
+STBL            | BULLISH    | 3h 10m     | 0.01956 - 0.01957            | 50.0%   
+哈基米             | BULLISH    | 3h 11m     | 0.01214 - 0.01228            | 0.0%    
+CYS             | BEARISH    | 3h 23m     | 0.04661 - 0.04662            | 94.4%   
+FOLKS           | BULLISH    | 3h 23m     | 2.4580 - 2.4680              | 41.2%   
+LIGHT           | BULLISH    | 3h 24m     | 0.21980 - 0.22020            | 0.0%    
+STABLE          | BEARISH    | 3h 25m     | 0.02403 - 0.02407            | 0.0%    
+CLO             | BULLISH    | 3h 38m     | 0.03304 - 0.03315            | 0.0%    
+SONIC           | BULLISH    | 3h 40m     | 0.01785 - 0.01788            | 0.0%    
+SWARMS          | BULLISH    | 3h 40m     | 0.00728700 - 0.00739600      | 48.6%   
+TAC             | BULLISH    | 3h 40m     | 0.00110900 - 0.00111600      | 0.0%    
+TAKE            | BULLISH    | 3h 40m     | 0.06461 - 0.06462            | 87.5%   
+TRUTH           | BULLISH    | 3h 40m     | 0.01498 - 0.01507            | 0.0%    
+VELVET          | BULLISH    | 3h 40m     | 0.10310 - 0.10324            | 0.0%    
+ELSA            | BEARISH    | 3h 53m     | 0.11617 - 0.11759            | 41.1%   
+TOSHI           | BULLISH    | 3h 55m     | 0.00007760 - 0.00007830      | 0.0%    
+BIRB            | BULLISH    | 4h 7m      | 0.05398 - 0.05422            | 0.0%    
+BSB             | BEARISH    | 4h 7m      | 0.07017 - 0.07116            | 0.0%    
+HANA            | BULLISH    | 4h 8m      | 0.01548 - 0.01552            | 0.0%    
+ICNT            | BULLISH    | 4h 8m      | 0.34200 - 0.34640            | 0.0%    
+MOVE            | BEARISH    | 4h 9m      | 0.00458300 - 0.00459600      | 27.8%   
+PREDICT         | BULLISH    | 4h 9m      | 1.1072 - 1.1073              | 98.9%   
+ALCH            | BEARISH    | 4h 22m     | 0.02754 - 0.02755            | 83.3%   
+CVC             | BEARISH    | 4h 23m     | 0.01657 - 0.01659            | 0.0%    
+SKY             | BULLISH    | 4h 25m     | 0.04749 - 0.04760            | 81.0%   
+SKYAI           | BEARISH    | 4h 25m     | 0.03497 - 0.03564            | 0.0%    
+BAN             | BULLISH    | 4h 37m     | 0.05153 - 0.05165            | 0.0%    
+JUP             | BEARISH    | 4h 39m     | 0.24640 - 0.24680            | 0.0%    
+ZORA            | BULLISH    | 4h 41m     | 0.00426900 - 0.00427700      | 0.0%    
+GUA             | BULLISH    | 4h 53m     | 0.03455 - 0.03457            | 0.0%    
+SOON            | BULLISH    | 4h 55m     | 0.24390 - 0.24420            | 0.0%    
+CHIP            | BEARISH    | 5h 8m      | 0.02804 - 0.02816            | 33.3%   
+DEEP            | BEARISH    | 5h 8m      | 0.01157 - 0.01158            | 0.0%    
+SOLV            | BEARISH    | 5h 10m     | 0.00406100 - 0.00407300      | 42.9%   
+ALPINE          | BEARISH    | 5h 22m     | 0.24620 - 0.24630            | 85.7%   
+AT              | BEARISH    | 5h 22m     | 0.05350 - 0.05400            | 0.0%    
+COAI            | BEARISH    | 5h 23m     | 0.17820 - 0.17830            | 92.9%   
+KOMA            | BEARISH    | 5h 24m     | 0.01234 - 0.01240            | 20.3%   
+ACU             | BULLISH    | 5h 36m     | 0.10366 - 0.10377            | 80.4%   
+EVAA            | BEARISH    | 5h 38m     | 12.4774 - 12.6577            | 0.0%    
+FLOCK           | BEARISH    | 5h 38m     | 0.02745 - 0.02746            | 0.0%    
+HAEDAL          | BEARISH    | 5h 38m     | 0.01768 - 0.01784            | 40.7%   
+PORTAL          | BEARISH    | 5h 39m     | 0.01325 - 0.01336            | 0.0%    
+SEI             | BEARISH    | 5h 40m     | 0.03683 - 0.03687            | 0.0%    
+XPIN            | BEARISH    | 5h 40m     | 0.00074280 - 0.00074420      | 0.0%    
+MAGMA           | BEARISH    | 5h 54m     | 0.25683 - 0.25754            | 0.0%    
+SXT             | BULLISH    | 5h 55m     | 0.00835800 - 0.00836100      | 0.0%    
+WCT             | BULLISH    | 5h 55m     | 0.02655 - 0.02657            | 83.3%   
+XAN             | BULLISH    | 5h 55m     | 0.00780600 - 0.00780700      | 94.7%   
+C               | BULLISH    | 6h 7m      | 0.05939 - 0.05948            | 35.7%   
+IOTX            | BULLISH    | 6h 8m      | 0.00235600 - 0.00236500      | 18.2%   
+KAT             | BULLISH    | 6h 9m      | 0.00302200 - 0.00302700      | 0.0%    
+ORDER           | BULLISH    | 6h 9m      | 0.02529 - 0.02531            | 0.0%    
+UB              | BULLISH    | 6h 10m     | 0.10304 - 0.10310            | 83.8%   
+WET             | BULLISH    | 6h 25m     | 0.03646 - 0.03663            | 22.7%   
+ZEREBRO         | BULLISH    | 6h 25m     | 0.02098 - 0.02106            | 14.3%   
+B               | BEARISH    | 6h 37m     | 0.09940 - 0.09990            | 44.4%   
+ON              | BEARISH    | 6h 39m     | 0.09560 - 0.09620            | 0.0%    
+QNT             | BEARISH    | 6h 39m     | 137.3900 - 137.6000          | 60.4%   
+ATH             | BULLISH    | 6h 52m     | 0.00364500 - 0.00367300      | 26.3%   
+MINA            | BULLISH    | 6h 54m     | 0.04062 - 0.04063            | 95.2%   
+POWER           | BULLISH    | 6h 54m     | 0.05707 - 0.05710            | 80.0%   
+M               | BEARISH    | 7h 9m      | 0.76080 - 0.76150            | 30.0%   
+DATAIP          | BEARISH    | 7h 23m     | 0.07540 - 0.07560            | 0.0%    
+BICO            | BEARISH    | 7h 37m     | 0.01136 - 0.01138            | 33.3%   
+RIF             | BEARISH    | 7h 39m     | 0.03398 - 0.03457            | 0.0%    
+B2              | BEARISH    | 7h 52m     | 0.39990 - 0.40060            | 74.1%   
+YGG             | BEARISH    | 9h 25m     | 0.02096 - 0.02104            | 33.3%   
+BMT             | BEARISH    | 9h 37m     | 0.01664 - 0.01671            | 0.0%    
+1000RATS        | BULLISH    | 10h 6m     | 0.01084 - 0.01086            | 81.8%   
+ARKM            | BULLISH    | 10h 7m     | 0.06900 - 0.06920            | 60.0%   
+AZTEC           | BULLISH    | 10h 7m     | 0.00818000 - 0.00823000      | 16.7%   
+FLUID           | BULLISH    | 10h 8m     | 1.4870 - 1.5030              | 5.9%    
+GIGGLE          | BULLISH    | 10h 8m     | 20.0700 - 20.1600            | 35.7%   
+LPT             | BULLISH    | 10h 9m     | 1.0560 - 1.0580              | 77.8%   
+MOCA            | BULLISH    | 10h 9m     | 0.00549900 - 0.00551900      | 45.9%   
+MORPHO          | BULLISH    | 10h 9m     | 1.5222 - 1.5289              | 26.4%   
+RECALL          | BULLISH    | 10h 9m     | 0.02195 - 0.02202            | 61.1%   
+RPL             | BULLISH    | 10h 10m    | 1.2230 - 1.2290              | 33.3%   
+UAI             | BULLISH    | 10h 10m    | 0.02677 - 0.02684            | 22.2%   
+W               | BULLISH    | 10h 10m    | 0.00882900 - 0.00884300      | 54.8%   
+XNY             | BULLISH    | 10h 10m    | 0.00457700 - 0.00459000      | 67.5%   
+GTC             | BULLISH    | 10h 23m    | 0.11757 - 0.11759            | 92.6%   
+POPCAT          | BULLISH    | 10h 24m    | 0.02702 - 0.02707            | 0.0%    
+LYN             | BULLISH    | 10h 54m    | 0.01850 - 0.01883            | 48.4%   
+MMT             | BEARISH    | 11h 9m     | 0.13250 - 0.13340            | 0.0%    
+FOGO            | BULLISH    | 11h 38m    | 0.00149700 - 0.00149800      | 96.2%   
+REZ             | BULLISH    | 11h 39m    | 0.00239500 - 0.00239800      | 66.7%   
+AIXBT           | BULLISH    | 11h 52m    | 0.01224 - 0.01227            | 25.0%   
+BROCCOLIF3B     | BULLISH    | 11h 52m    | 0.00418800 - 0.00420400      | 0.0%    
+PLAY            | BULLISH    | 12h 39m    | 0.00672000 - 0.00673300      | 62.9%   
+SLX             | BEARISH    | 12h 40m    | 0.03099 - 0.03103            | 0.0%    
+WLFI            | BEARISH    | 12h 40m    | 0.01499 - 0.01535            | 0.0%    
+BILL            | BULLISH    | 12h 52m    | 0.00395300 - 0.00395400      | 0.0%    
+TREE            | BULLISH    | 12h 55m    | 0.02706 - 0.02710            | 0.0%    
+1000FLOKI       | BULLISH    | 13h 6m     | 0.01587 - 0.01601            | 0.0%    
+APT             | BULLISH    | 13h 7m     | 0.37220 - 0.37320            | 73.0%   
+ATOM            | BULLISH    | 13h 7m     | 1.1500 - 1.1560              | 0.0%    
+BAND            | BULLISH    | 13h 7m     | 0.14880 - 0.14980            | 0.0%    
+BNT             | BULLISH    | 13h 7m     | 0.21120 - 0.21280            | 5.9%    
+BOME            | BULLISH    | 13h 7m     | 0.00044760 - 0.00045180      | 0.0%    
+BROCCOLI714     | BULLISH    | 13h 7m     | 0.01284 - 0.01291            | 0.0%    
+CELO            | BULLISH    | 13h 8m     | 0.05704 - 0.05754            | 25.4%   
+CGPT            | BULLISH    | 13h 8m     | 0.01182 - 0.01190            | 0.0%    
+CHILLGUY        | BULLISH    | 13h 8m     | 0.00723900 - 0.00729900      | 0.0%    
+CHR             | BULLISH    | 13h 8m     | 0.01294 - 0.01301            | 30.0%   
+CTK             | BULLISH    | 13h 8m     | 0.06666 - 0.06736            | 0.0%    
+CTSI            | BULLISH    | 13h 8m     | 0.01925 - 0.01935            | 33.3%   
+ENJ             | BULLISH    | 13h 8m     | 0.01801 - 0.01814            | 13.3%   
+ETHW            | BULLISH    | 13h 8m     | 0.15680 - 0.15740            | 66.7%   
+F               | BULLISH    | 13h 8m     | 0.00209000 - 0.00211000      | 0.0%    
+FIDA            | BULLISH    | 13h 8m     | 0.01266 - 0.01275            | 18.2%   
+GRT             | BULLISH    | 13h 8m     | 0.01599 - 0.01607            | 0.0%    
+IO              | BULLISH    | 13h 8m     | 0.09350 - 0.09420            | 0.0%    
+MAGIC           | BULLISH    | 13h 9m     | 0.06393 - 0.06394            | 98.1%   
+MOODENG         | BULLISH    | 13h 9m     | 0.02792 - 0.02814            | 24.1%   
+MTL             | BULLISH    | 13h 9m     | 0.19950 - 0.19990            | 73.3%   
+NXPC            | BULLISH    | 13h 9m     | 0.12540 - 0.12680            | 12.5%   
+OPN             | BULLISH    | 13h 9m     | 0.03115 - 0.03143            | 0.0%    
+PENGU           | BULLISH    | 13h 9m     | 0.00429000 - 0.00429600      | 88.2%   
+PIXEL           | BULLISH    | 13h 9m     | 0.00285100 - 0.00287400      | 0.0%    
+PONS            | BULLISH    | 13h 9m     | 0.11500 - 0.11620            | 50.0%   
+POWR            | BULLISH    | 13h 9m     | 0.03791 - 0.03809            | 30.8%   
+RONIN           | BULLISH    | 13h 9m     | 0.03366 - 0.03396            | 0.0%    
+SAPIEN          | BULLISH    | 13h 10m    | 0.03519 - 0.03535            | 27.3%   
+SOMI            | BULLISH    | 13h 10m    | 0.10890 - 0.10920            | 62.5%   
+SPELL           | BULLISH    | 13h 10m    | 0.00005660 - 0.00005700      | 0.0%    
+STEEM           | BULLISH    | 13h 10m    | 0.04250 - 0.04273            | 34.3%   
+TLM             | BULLISH    | 13h 10m    | 0.00087500 - 0.00087800      | 0.0%    
+TST             | BULLISH    | 13h 10m    | 0.01053 - 0.01058            | 16.7%   
+TWT             | BULLISH    | 13h 10m    | 0.28530 - 0.28730            | 0.0%    
+YFI             | BULLISH    | 13h 10m    | 1,547.00 - 1,554.00          | 41.7%   
+MYX             | BULLISH    | 13h 24m    | 0.03590 - 0.03592            | 0.0%    
+ZIL             | BULLISH    | 13h 25m    | 0.00080700 - 0.00080900      | 0.0%    
+ONDO            | BEARISH    | 16h 24m    | 0.28020 - 0.28050            | 0.0%    
+MELANIA         | BEARISH    | 16h 39m    | 0.04726 - 0.04778            | 23.5%   
+AXL             | BEARISH    | 17h 22m    | 0.03121 - 0.03126            | 28.6%   
+SAGA            | BEARISH    | 17h 25m    | 0.01387 - 0.01389            | 50.0%   
+WAXP            | BEARISH    | 17h 25m    | 0.00337800 - 0.00338300      | 0.0%    
+DRIFT           | BEARISH    | 18h 8m     | 0.00974000 - 0.00976000      | 89.5%   
+RESOLV          | BEARISH    | 19h 24m    | 0.01447 - 0.01459            | 42.9%   
+ACT             | BULLISH    | 20h 36m    | 0.00915600 - 0.00922900      | 0.0%    
+STAR            | BULLISH    | 22h 40m    | 0.02804 - 0.02808            | 33.3%   
+ALICE           | BULLISH    | 1d 1h      | 0.09500 - 0.09510            | 0.0%    
+PIPPIN          | BEARISH    | 1d 5h      | 0.01598 - 0.01599            | 66.7%   
+TAG             | BULLISH    | 1d 9h      | 0.00051850 - 0.00051970      | 0.0%    
+KERNEL          | BULLISH    | 1d 10h     | 0.03967 - 0.03977            | 28.6%   
