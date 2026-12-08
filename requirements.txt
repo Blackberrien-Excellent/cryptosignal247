@@ -1,0 +1,15 @@
+flask
+gunicorn
+requests
+pandas
+numpy
+aiohttp
+ccxt
+rich
+colorama
+beautifulsoup4
+pytz
+tzdata
+yfinance
+ta
+scipy
