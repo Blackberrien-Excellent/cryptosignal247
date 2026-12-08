@@ -42,7 +42,7 @@ jobs:
             for f in *.html; do cp "$f" ../../aio-rsivwap.html && break; done
           elif [ "$IDX" -eq 2 ]; then
             echo "Running AIO-FVG..."
-            cd screeners/AIO-FVG && printf "n\nn\n" | timeout 300 python screener.py || true
+            cd screeners/AIO-FVG && printf "1\nn\nn\n" | timeout 300 python screener.py || true
             for f in *.html; do cp "$f" ../../aio-fvg.html && break; done
           elif [ "$IDX" -eq 3 ]; then
             echo "Running AIO-RSIEMA..."
