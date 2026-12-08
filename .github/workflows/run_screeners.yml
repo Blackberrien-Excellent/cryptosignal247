@@ -9,9 +9,9 @@ permissions:
   contents: write
 
 jobs:
-  run-screeners:
+  run-screener:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -26,49 +26,44 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests pandas numpy aiohttp ccxt rich colorama beautifulsoup4 pytz tzdata yfinance
 
-      - name: Run AIO-XRO
+      - name: Run next screener in rotation
         run: |
-          cd screeners/AIO-XRO
-          timeout 240 python aio_xro_screener.py || true
-          for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-xro.html && break; done
+          IDX=$(( ${{ github.run_number }} % 6 ))
+          echo "Rotation index: $IDX (run_number=${{ github.run_number }})"
 
-      - name: Run AIO-RSIVWAP
-        run: |
-          cd screeners/AIO-RSIVWAP
-          timeout 240 python screener.py || true
-          for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-rsivwap.html && break; done
+          if [ "$IDX" -eq 0 ]; then
+            echo "Running AIO-XRO..."
+            cd screeners/AIO-XRO && timeout 300 python aio_xro_screener.py || true
+            for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-xro.html && break; done
+          elif [ "$IDX" -eq 1 ]; then
+            echo "Running AIO-RSIVWAP..."
+            cd screeners/AIO-RSIVWAP && timeout 300 python screener.py || true
+            for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-rsivwap.html && break; done
+          elif [ "$IDX" -eq 2 ]; then
+            echo "Running AIO-FVG..."
+            cd screeners/AIO-FVG && printf "n\nn\n" | timeout 300 python screener.py || true
+            for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-fvg.html && break; done
+          elif [ "$IDX" -eq 3 ]; then
+            echo "Running AIO-RSIEMA..."
+            cd screeners/AIO-RSIEMA && timeout 300 python crypto_screener.py || true
+            for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-rsiema.html && break; done
+          elif [ "$IDX" -eq 4 ]; then
+            echo "Running AIO-ORB..."
+            cd screeners/AIO-ORB && timeout 300 python aio_orb_screener.py || true
+            for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-orb.html && break; done
+          else
+            echo "Running AIO-SEMA..."
+            cd screeners/AIO-SEMA && timeout 300 python aio_dcl_screener.py || true
+            for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-sema.html && break; done
+          fi
 
-      - name: Run AIO-FVG
-        run: |
-          cd screeners/AIO-FVG
-          printf "n\nn\n" | timeout 240 python screener.py || true
-          for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-fvg.html && break; done
-
-      - name: Run AIO-RSIEMA
-        run: |
-          cd screeners/AIO-RSIEMA
-          timeout 240 python crypto_screener.py || true
-          for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-rsiema.html && break; done
-
-      - name: Run AIO-ORB
-        run: |
-          cd screeners/AIO-ORB
-          timeout 240 python aio_orb_screener.py || true
-          for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-orb.html && break; done
-
-      - name: Run AIO-SEMA
-        run: |
-          cd screeners/AIO-SEMA
-          timeout 240 python aio_dcl_screener.py || true
-          for f in *.html; do [ -f "$f" ] && cp "$f" ../../aio-sema.html && break; done
-
-      - name: Commit and push updated HTMLs
+      - name: Commit and push updated HTML
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add aio-xro.html aio-rsivwap.html aio-fvg.html aio-rsiema.html aio-orb.html aio-sema.html || true
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update screeners via GitHub Actions"
+            git commit -m "Auto-update screener via GitHub Actions"
             git pull --rebase origin main || true
             git push origin main
           else
