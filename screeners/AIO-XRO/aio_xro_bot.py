@@ -107,7 +107,7 @@ if hasattr(sys.stderr, "reconfigure"):
 # ══════════════════════════════════════════════
 # TELEGRAM CONFIGURATION
 # ══════════════════════════════════════════════
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "8622240409:AAECpvskjzDRSIJtSbukrG02QDU7e0cWnII")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
 MAIN_CHANNEL = os.environ.get("MAIN_CHANNEL", "@CryptoPremiumLab")
 ENABLE_TELEGRAM = os.environ.get("ENABLE_TELEGRAM", "False").lower() in ("true", "1", "yes")  # Muted for VPS Direct-to-Web Mode
 
